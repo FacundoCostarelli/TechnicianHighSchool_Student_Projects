@@ -2,7 +2,7 @@
 
 **Brief Description:** Presentation of EcoHelp, a mobile app idea about garbage islands in the ocean. It shows their position on a map, a cleaning goal for the year, news and activities to help. Prepared by a team of six at a 2018 hackathon.
 
-![App screens](Images/EcoHelp_App.png)
+![App screens](Images/ENG_EcoHelp_App.png)
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## Content
 
-- [EcoHelp_Presentation.pdf](EcoHelp_Presentation.pdf) and its editable [PowerPoint](EcoHelp_Presentation.pptx) version.
+- [EcoHelp_Presentation.pdf](ENG_EcoHelp_Presentation.pdf) and its editable [PowerPoint](ENG_EcoHelp_Presentation.pptx) version.
 
 It is a concept with screen designs. No application was programmed.
 

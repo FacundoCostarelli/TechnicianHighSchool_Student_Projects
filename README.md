@@ -49,6 +49,11 @@ On Windows, some paths are long. If the checkout fails, run `git config --global
 
 ---
 
+## About the documents
+Every report, presentation and spreadsheet has two versions: files that start with `ENG_` are in English and files that start with `ESP_` are the original in Spanish. The translation covers the text of the documents; the text inside photographs, scanned figures, datasheets and screenshots of code stays as in the original. The Arduino programs keep their comments in Spanish.
+
+---
+
 ## License
 Licensed under the [GNU General Public License v3.0](LICENSE), except for third-party material (figures from books, datasheets, photographs, trademarks), which keeps its own terms.
 

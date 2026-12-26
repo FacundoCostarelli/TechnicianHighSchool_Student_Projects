@@ -29,7 +29,7 @@
 
 Six servos separate red, green, white, yellow, blue and gray. Black caps need no servo: they fall at the end of the belt. If the dispenser sensor stays covered for too long, the motor turns backwards for one second to clear the jam.
 
-![Program flowchart](Images/Program_Flowchart.png)
+![Program flowchart](Images/ENG_Program_Flowchart.png)
 
 ---
 
@@ -72,7 +72,7 @@ cd "TechnicianHighSchool_Student_Projects/Bottle_Cap_Color_Sorter"
 ```
 
 2. Open `Firmware/detector_tapas_dosificador/detector_tapas_dosificador.ino`, choose *Arduino Mega* and upload it. It needs the `Servo` library.
-3. Fill the dispenser, connect the power supply and follow `Documentation/User_Manual.pdf`.
+3. Fill the dispenser, connect the power supply and follow `Documentation/ENG_User_Manual.pdf`.
 
 ---
 

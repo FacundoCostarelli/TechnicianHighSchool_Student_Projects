@@ -38,7 +38,7 @@
 
 ![Engranajes y cremallera para corte en acrílico](Images/Gears_And_Rack.png)
 
-- [Gear_Calculation.xlsx](Gears_And_Rack/Gear_Calculation.xlsx): planilla con dientes, módulo, diámetros y relación de transmisión.
+- [Gear_Calculation.xlsx](Gears_And_Rack/ESP_Gear_Calculation.xlsx): planilla con dientes, módulo, diámetros y relación de transmisión.
 - [SolidWorks](Gears_And_Rack/SolidWorks): piezas, ensambles y plano. `asemmble final` es el último ensamble; los demás son pruebas anteriores.
 - [Laser_Cutting](Gears_And_Rack/Laser_Cutting): plano para acrílico de 5,5 mm.
 

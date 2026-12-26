@@ -52,8 +52,8 @@ The enclosure measures 18.5 × 10.5 × 3.5 cm.
 
 ## Reports
 
-- [Embedded_Systems_Report](Documentation/Embedded_Systems_Report.pdf): sensors, connections, program and enclosure.
-- [Final_Project_Report](Documentation/Final_Project_Report.pdf): the station as a product, with materials, budget, production costs and market study. Prices are from 2019, in Argentine pesos.
+- [Embedded_Systems_Report](Documentation/ENG_Embedded_Systems_Report.pdf): sensors, connections, program and enclosure.
+- [Final_Project_Report](Documentation/ENG_Final_Project_Report.pdf): the station as a product, with materials, budget, production costs and market study. Prices are from 2019, in Argentine pesos.
 
 ---
 

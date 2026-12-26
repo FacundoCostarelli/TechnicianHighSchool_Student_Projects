@@ -25,7 +25,7 @@
 
 The phone sends one character per button to the HC-06 module, which passes it to the Arduino Nano at 9600 baud. The Nano sets the inputs of an L293D driver, and the driver feeds the three DC motors: two for moving and turning, and a central one for lift.
 
-![Circuit block diagram](Images/Circuit_Block_Diagram.png)
+![Circuit block diagram](Images/ENG_Circuit_Block_Diagram.png)
 
 | Character | Button | Action |
 | :---: | :--- | :--- |
@@ -60,7 +60,7 @@ Made in MIT App Inventor: a list to choose the paired HC-06 and five buttons, ea
 
 The installable file is not published. The app can be rebuilt from the blocks above.
 
-More images: [app design view](Images/App_Designer_View.png), [app flow diagram](Images/App_Flow_Diagram.png), [flow diagram of an earlier firmware](Images/Firmware_Flow_Diagram.png), [cabin drawing](Images/Cabin_Cutting_Layout.png), [electronics](Images/Zeppelin_Photo_1.jpg) and [underside](Images/Zeppelin_Photo_2.jpg).
+More images: [app design view](Images/App_Designer_View.png), [app flow diagram](Images/ENG_App_Flow_Diagram.png), [flow diagram of an earlier firmware](Images/ENG_Firmware_Flow_Diagram.png), [cabin drawing](Images/Cabin_Cutting_Layout.png), [electronics](Images/Zeppelin_Photo_1.jpg) and [underside](Images/Zeppelin_Photo_2.jpg).
 
 ---
 

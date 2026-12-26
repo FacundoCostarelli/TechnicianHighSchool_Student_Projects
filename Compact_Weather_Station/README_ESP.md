@@ -52,8 +52,8 @@ El gabinete mide 18,5 × 10,5 × 3,5 cm.
 
 ## Informes
 
-- [Embedded_Systems_Report](Documentation/Embedded_Systems_Report.pdf): sensores, conexiones, programa y gabinete.
-- [Final_Project_Report](Documentation/Final_Project_Report.pdf): la estación como producto, con materiales, presupuesto, costos de producción y estudio de mercado. Los precios son de 2019, en pesos argentinos.
+- [Embedded_Systems_Report](Documentation/ESP_Embedded_Systems_Report.pdf): sensores, conexiones, programa y gabinete.
+- [Final_Project_Report](Documentation/ESP_Final_Project_Report.pdf): la estación como producto, con materiales, presupuesto, costos de producción y estudio de mercado. Los precios son de 2019, en pesos argentinos.
 
 ---
 

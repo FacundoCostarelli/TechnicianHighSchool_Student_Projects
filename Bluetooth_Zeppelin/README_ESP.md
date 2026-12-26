@@ -25,7 +25,7 @@
 
 El teléfono envía un carácter por cada botón al módulo HC-06, que lo pasa al Arduino Nano a 9600 baudios. El Nano maneja las entradas de un driver L293D, y el driver alimenta los tres motores de corriente continua: dos para avanzar y girar, y uno central para elevarse.
 
-![Diagrama en bloques del circuito](Images/Circuit_Block_Diagram.png)
+![Diagrama en bloques del circuito](Images/ESP_Circuit_Block_Diagram.png)
 
 | Carácter | Botón | Acción |
 | :---: | :--- | :--- |
@@ -60,7 +60,7 @@ Hecha en MIT App Inventor: una lista para elegir el HC-06 vinculado y cinco boto
 
 El archivo instalable no se publica. La aplicación se puede rehacer a partir de los bloques de arriba.
 
-Más imágenes: [vista de diseño de la aplicación](Images/App_Designer_View.png), [diagrama de flujo de la aplicación](Images/App_Flow_Diagram.png), [diagrama de flujo de un firmware anterior](Images/Firmware_Flow_Diagram.png), [plano de la cabina](Images/Cabin_Cutting_Layout.png), [electrónica](Images/Zeppelin_Photo_1.jpg) y [parte inferior](Images/Zeppelin_Photo_2.jpg).
+Más imágenes: [vista de diseño de la aplicación](Images/App_Designer_View.png), [diagrama de flujo de la aplicación](Images/ESP_App_Flow_Diagram.png), [diagrama de flujo de un firmware anterior](Images/ESP_Firmware_Flow_Diagram.png), [plano de la cabina](Images/Cabin_Cutting_Layout.png), [electrónica](Images/Zeppelin_Photo_1.jpg) y [parte inferior](Images/Zeppelin_Photo_2.jpg).
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Trabajos escritos de 2018 y 2019 sobre electrónica de potencia, sensores industriales, comunicaciones digitales, la simulación de un radioenlace, una propuesta de guante para lengua de señas y un proceso productivo.
 
-![Diagrama de flujo del proceso de fabricación de un avión](Images/Airbus_Process_Flowchart.png)
+![Diagrama de flujo del proceso de fabricación de un avión](Images/ESP_Airbus_Process_Flowchart.png)
 
 ---
 

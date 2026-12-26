@@ -2,7 +2,7 @@
 
 **Brief Description:** Model of the USS Enterprise made of 3 mm wood sheets that fit together. It includes the assembly drawing and the files ready for the laser cutter. Made in 2018.
 
-![Assembled view, parts and exploded view](Images/Star_Trek_Sheet.png)
+![Assembled view, parts and exploded view](Images/ENG_Star_Trek_Sheet.png)
 
 ---
 
@@ -22,8 +22,8 @@
 
 | File | Content |
 | :--- | :--- |
-| [Star_Trek_Sheet_Final.pdf](Drawings/Star_Trek_Sheet_Final.pdf) | Assembled view, parts and exploded view |
-| [Star_Trek_A3.ai](Drawings/Star_Trek_A3.ai) and [Star_Trek_Sheet_1.pdf](Drawings/Star_Trek_Sheet_1.pdf) | Previous drawings |
+| [Star_Trek_Sheet_Final.pdf](Drawings/ENG_Star_Trek_Sheet_Final.pdf) | Assembled view, parts and exploded view |
+| [Star_Trek_A3.ai](Drawings/Star_Trek_A3.ai) and [Star_Trek_Sheet_1.pdf](Drawings/ENG_Star_Trek_Sheet_1.pdf) | Previous drawings |
 | [All_Parts_Wood_3mm.ai](Laser_Cutting/All_Parts_Wood_3mm.ai) | All the parts together |
 | [All_Parts_Corrected_Nesting.ai](Laser_Cutting/All_Parts_Corrected_Nesting.ai) | Same parts, rearranged to use less wood |
 | [Sheets](Laser_Cutting/Sheets) | Parts divided into five sheets: saucer, hull, base and pylons |

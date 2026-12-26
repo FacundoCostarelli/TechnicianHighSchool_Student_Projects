@@ -38,7 +38,7 @@
 
 ![Gears and rack for acrylic cutting](Images/Gears_And_Rack.png)
 
-- [Gear_Calculation.xlsx](Gears_And_Rack/Gear_Calculation.xlsx): spreadsheet with teeth, module, diameters and transmission ratio.
+- [Gear_Calculation.xlsx](Gears_And_Rack/ENG_Gear_Calculation.xlsx): spreadsheet with teeth, module, diameters and transmission ratio.
 - [SolidWorks](Gears_And_Rack/SolidWorks): parts, assemblies and drawing. `asemmble final` is the last assembly; the others are earlier tests.
 - [Laser_Cutting](Gears_And_Rack/Laser_Cutting): drawing for 5.5 mm acrylic.
 

@@ -29,7 +29,7 @@
 
 Seis servos separan rojo, verde, blanco, amarillo, azul y gris. Las tapas negras no necesitan servo: caen al final de la cinta. Si el sensor del dosificador queda tapado demasiado tiempo, el motor gira al revés durante un segundo para destrabarlo.
 
-![Diagrama de flujo del programa](Images/Program_Flowchart.png)
+![Diagrama de flujo del programa](Images/ESP_Program_Flowchart.png)
 
 ---
 
@@ -72,7 +72,7 @@ cd "TechnicianHighSchool_Student_Projects/Bottle_Cap_Color_Sorter"
 ```
 
 2. Abrir `Firmware/detector_tapas_dosificador/detector_tapas_dosificador.ino`, elegir *Arduino Mega* y cargarlo. Necesita la biblioteca `Servo`.
-3. Cargar el dosificador, conectar la fuente y seguir `Documentation/User_Manual.pdf`.
+3. Cargar el dosificador, conectar la fuente y seguir `Documentation/ESP_User_Manual.pdf`.
 
 ---
 

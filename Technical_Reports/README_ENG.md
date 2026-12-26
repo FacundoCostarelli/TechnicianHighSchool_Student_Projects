@@ -2,7 +2,7 @@
 
 **Brief Description:** Written work from 2018 and 2019 about power electronics, industrial sensors, digital communications, a radio link simulation, a proposal for a sign language glove and a production process.
 
-![Flowchart of the aircraft production process](Images/Airbus_Process_Flowchart.png)
+![Flowchart of the aircraft production process](Images/ENG_Airbus_Process_Flowchart.png)
 
 ---
 

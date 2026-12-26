@@ -49,6 +49,11 @@ En Windows, algunas rutas son largas. Si el checkout falla, ejecutar antes `git 
 
 ---
 
+## Sobre los documentos
+Cada informe, presentación y planilla tiene dos versiones: los archivos que empiezan con `ESP_` son los originales en español y los que empiezan con `ENG_` están en inglés. La traducción cubre el texto de los documentos; el texto que está dentro de fotografías, figuras escaneadas, hojas de datos y capturas de código queda como en el original. Los programas de Arduino conservan sus comentarios en español.
+
+---
+
 ## Licencia
 Licenciado bajo la [Licencia Pública General GNU v3.0](LICENSE), salvo el material de terceros (figuras de libros, hojas de datos, fotografías, marcas), que conserva sus propios términos.
 

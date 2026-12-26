@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Presentación de EcoHelp, una idea de aplicación móvil sobre las islas de basura en el océano. Muestra su posición en un mapa, una meta de limpieza para el año, noticias y actividades para ayudar. La preparó un equipo de seis personas en un hackatón de 2018.
 
-![Pantallas de la aplicación](Images/EcoHelp_App.png)
+![Pantallas de la aplicación](Images/ESP_EcoHelp_App.png)
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## Contenido
 
-- [EcoHelp_Presentation.pdf](EcoHelp_Presentation.pdf) y su versión editable en [PowerPoint](EcoHelp_Presentation.pptx).
+- [EcoHelp_Presentation.pdf](ESP_EcoHelp_Presentation.pdf) y su versión editable en [PowerPoint](ESP_EcoHelp_Presentation.pptx).
 
 Es un concepto con diseños de pantallas. No se programó ninguna aplicación.
 

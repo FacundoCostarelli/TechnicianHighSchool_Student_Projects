@@ -2,7 +2,7 @@
 
 **Descripción Breve:** Maqueta de la nave USS Enterprise hecha con láminas de madera de 3 mm que encastran entre sí. Incluye el plano de armado y los archivos listos para la cortadora láser. Hecha en 2018.
 
-![Vista armada, piezas y despiece](Images/Star_Trek_Sheet.png)
+![Vista armada, piezas y despiece](Images/ESP_Star_Trek_Sheet.png)
 
 ---
 
@@ -22,8 +22,8 @@
 
 | Archivo | Contenido |
 | :--- | :--- |
-| [Star_Trek_Sheet_Final.pdf](Drawings/Star_Trek_Sheet_Final.pdf) | Vista armada, piezas y despiece |
-| [Star_Trek_A3.ai](Drawings/Star_Trek_A3.ai) y [Star_Trek_Sheet_1.pdf](Drawings/Star_Trek_Sheet_1.pdf) | Planos anteriores |
+| [Star_Trek_Sheet_Final.pdf](Drawings/ESP_Star_Trek_Sheet_Final.pdf) | Vista armada, piezas y despiece |
+| [Star_Trek_A3.ai](Drawings/Star_Trek_A3.ai) y [Star_Trek_Sheet_1.pdf](Drawings/ESP_Star_Trek_Sheet_1.pdf) | Planos anteriores |
 | [All_Parts_Wood_3mm.ai](Laser_Cutting/All_Parts_Wood_3mm.ai) | Todas las piezas juntas |
 | [All_Parts_Corrected_Nesting.ai](Laser_Cutting/All_Parts_Corrected_Nesting.ai) | Las mismas piezas, reordenadas para usar menos madera |
 | [Sheets](Laser_Cutting/Sheets) | Piezas divididas en cinco láminas: plato, casco, base y soportes |
