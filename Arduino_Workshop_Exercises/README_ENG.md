@@ -23,12 +23,12 @@
 | [1_LED_Chaser](1_LED_Chaser) | Eight LEDs that light in sequence back and forth, four times. Includes report | Compiles |
 | [2_Seven_Segment_Counter](2_Seven_Segment_Counter) | 0 to 9 counter (`CONTADOR`) and first test from 0 to 3 (`sketch_may03a`) | Compiles |
 | [3_CD4511_Counter](3_CD4511_Counter) | Two multiplexed digits with a CD4511: automatic counter, counter with button and stopwatch | Compiles |
-| [4_Digital_Clock](4_Digital_Clock) | Start of a digital clock | Incomplete, does not compile |
-| [5_LED_Matrix](5_LED_Matrix) | Start of a 5x7 LED matrix | Incomplete, does not compile |
+| [4_Digital_Clock](4_Digital_Clock) | HH:MM clock on a four-digit multiplexed display with 2N2222 transistors | Completed in 2026, compiles |
+| [5_LED_Matrix](5_LED_Matrix) | 5x7 LED matrix that shows the letter C by scanning the columns | Completed in 2026, compiles |
 | [6_Thermometer_Board](6_Thermometer_Board) | KiCad board: LM35 sensor, LM324, ADC0808 converter and eight LEDs | Design |
 | [7_Analog_And_Power](7_Analog_And_Power) | TRIAC control, motor speed control with NE555 (with report) and transceiver | Simulations and report |
 
-The sketches were compiled for this repository with the Arduino AVR compiler. They were not tested again on real hardware.
+The sketches were compiled for this repository with the Arduino AVR compiler. They were not tested again on real hardware. Exercises 4 and 5 were left unfinished in 2018 and were completed for this repository; the Arduino pins of both are listed at the top of each sketch.
 
 ---
 
@@ -53,9 +53,10 @@ cd "TechnicianHighSchool_Student_Projects/Arduino_Workshop_Exercises"
 ---
 
 ## Common Issues
-1. **Exercises 4 and 5 do not compile:** they were left unfinished and are published as they were.
-2. **Uploading fails with the circuit connected:** several exercises use pins 0 and 1, which are the serial port. Disconnect them while uploading.
-3. **KiCad reports missing symbols or footprints:** the libraries of the original computer are not all included. The boards keep their footprints inside the `.kicad_pcb` file, so they open correctly.
+1. **The clock always starts at 12:00:** it has no buttons to set the time. Change `hora` and `minuto` at the top of the sketch before uploading it.
+2. **The clock or matrix simulation does nothing:** the Proteus files are the original ones. The clock file only has the display and its transistors, so the Arduino has to be added and wired; in the matrix file, check the wiring against the pins in the sketch.
+3. **Uploading fails with the circuit connected:** several exercises use pins 0 and 1, which are the serial port. Disconnect them while uploading.
+4. **KiCad reports missing symbols or footprints:** the libraries of the original computer are not all included. The boards keep their footprints inside the `.kicad_pcb` file, so they open correctly.
 
 ---
 

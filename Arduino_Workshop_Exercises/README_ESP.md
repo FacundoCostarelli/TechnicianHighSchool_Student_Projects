@@ -23,12 +23,12 @@
 | [1_LED_Chaser](1_LED_Chaser) | Ocho LED que se encienden en secuencia, ida y vuelta, cuatro veces. Incluye informe | Compila |
 | [2_Seven_Segment_Counter](2_Seven_Segment_Counter) | Contador de 0 a 9 (`CONTADOR`) y primera prueba de 0 a 3 (`sketch_may03a`) | Compila |
 | [3_CD4511_Counter](3_CD4511_Counter) | Dos dígitos multiplexados con un CD4511: contador automático, contador con botón y cronómetro | Compila |
-| [4_Digital_Clock](4_Digital_Clock) | Comienzo de un reloj digital | Incompleto, no compila |
-| [5_LED_Matrix](5_LED_Matrix) | Comienzo de una matriz de LED de 5x7 | Incompleto, no compila |
+| [4_Digital_Clock](4_Digital_Clock) | Reloj HH:MM en un display multiplexado de cuatro dígitos con transistores 2N2222 | Terminado en 2026, compila |
+| [5_LED_Matrix](5_LED_Matrix) | Matriz de LED de 5x7 que muestra la letra C barriendo las columnas | Terminado en 2026, compila |
 | [6_Thermometer_Board](6_Thermometer_Board) | Placa en KiCad: sensor LM35, LM324, conversor ADC0808 y ocho LED | Diseño |
 | [7_Analog_And_Power](7_Analog_And_Power) | Control con TRIAC, control de velocidad de un motor con NE555 (con informe) y transceptor | Simulaciones e informe |
 
-Los programas se compilaron para este repositorio con el compilador AVR de Arduino. No se volvieron a probar en hardware real.
+Los programas se compilaron para este repositorio con el compilador AVR de Arduino. No se volvieron a probar en hardware real. Los ejercicios 4 y 5 habían quedado sin terminar en 2018 y se completaron para este repositorio; los pines de Arduino de ambos están al comienzo de cada programa.
 
 ---
 
@@ -53,9 +53,10 @@ cd "TechnicianHighSchool_Student_Projects/Arduino_Workshop_Exercises"
 ---
 
 ## Problemas Comunes
-1. **Los ejercicios 4 y 5 no compilan:** quedaron sin terminar y se publican como estaban.
-2. **La carga falla con el circuito conectado:** varios ejercicios usan los pines 0 y 1, que son el puerto serie. Desconectarlos durante la carga.
-3. **KiCad avisa que faltan símbolos o huellas:** no se incluyen todas las bibliotecas de la computadora original. Las placas guardan sus huellas dentro del archivo `.kicad_pcb`, por lo que se abren bien.
+1. **El reloj siempre arranca a las 12:00:** no tiene botones para ponerlo en hora. Cambiar `hora` y `minuto` al comienzo del programa antes de cargarlo.
+2. **La simulación del reloj o de la matriz no hace nada:** los archivos de Proteus son los originales. El del reloj solo tiene el display y sus transistores, así que hay que agregar y conectar el Arduino; en el de la matriz, revisar que las conexiones coincidan con los pines del programa.
+3. **La carga falla con el circuito conectado:** varios ejercicios usan los pines 0 y 1, que son el puerto serie. Desconectarlos durante la carga.
+4. **KiCad avisa que faltan símbolos o huellas:** no se incluyen todas las bibliotecas de la computadora original. Las placas guardan sus huellas dentro del archivo `.kicad_pcb`, por lo que se abren bien.
 
 ---
 

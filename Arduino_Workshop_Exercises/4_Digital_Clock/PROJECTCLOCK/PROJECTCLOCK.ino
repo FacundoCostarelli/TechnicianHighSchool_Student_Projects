@@ -1,37 +1,71 @@
+// Reloj digital HH:MM con un display multiplexado de 4 digitos catodo comun.
+// Ejercicio del taller de 2018, terminado en 2026 para este repositorio.
+//
+// Segmentos a..g: pines 0 a 6, encienden con HIGH.
+// Digitos: pines 7 a 10, cada uno a la base de un 2N2222 a traves de 10k
+// (el digito se enciende con HIGH). El 7 es la decena de hora y el 10 la
+// unidad de minuto.
 int SEG[]={0,1,2,3,4,5,6};
-int r;
+int DIG[]={7,8,9,10};
+
+// Hora a la que arranca el reloj
+int hora=12;
+int minuto=0;
+
+const unsigned long MINUTO_MS=60000UL;
+unsigned long anterior=0;
+
 void setup() {
   int i;
   for(i=0;i<7;i++){
     pinMode(SEG[i],OUTPUT);
   }
-  pinMode(r(7),OUTPUT);
-  r=0;
+  for(i=0;i<4;i++){
+    pinMode(DIG[i],OUTPUT);
+    digitalWrite(DIG[i],LOW);
+  }
+  anterior=millis();
 }
 void loop() {
-  ZERO();
-  delay(500);
-  ONE();
-  delay(500);
-  TWO();
-  delay(500);
-  THREE();
-  delay(500);
-  FOUR();
-  delay(500);
-  FIVE();
-  delay(500);
-  SIX();
-  delay(500);
-  SEVEN();
-  delay(500);
-  EIGHT();
-  delay(500);
-  NINE();
-  delay(500);
-  int r;
-  
-  
+  if(millis()-anterior>=MINUTO_MS){
+    anterior=anterior+MINUTO_MS; //se suma el periodo para no acumular error
+    AVANZAR();
+  }
+  MOSTRAR(0,hora/10);
+  MOSTRAR(1,hora%10);
+  MOSTRAR(2,minuto/10);
+  MOSTRAR(3,minuto%10);
+}
+void AVANZAR(){
+  minuto=minuto+1;
+  if(minuto==60){
+    minuto=0;
+    hora=hora+1;
+  }
+  if(hora==24){
+    hora=0;
+  }
+}
+//Enciende un solo digito durante 4 ms
+void MOSTRAR(int d,int n){
+  NUMERO(n);
+  digitalWrite(DIG[d],HIGH);
+  delay(4);
+  digitalWrite(DIG[d],LOW);
+}
+void NUMERO(int n){
+  switch(n){
+    case 0: ZERO(); break;
+    case 1: ONE(); break;
+    case 2: TWO(); break;
+    case 3: THREE(); break;
+    case 4: FOUR(); break;
+    case 5: FIVE(); break;
+    case 6: SIX(); break;
+    case 7: SEVEN(); break;
+    case 8: EIGHT(); break;
+    case 9: NINE(); break;
+  }
 }
 void ZERO(){
   int j;
