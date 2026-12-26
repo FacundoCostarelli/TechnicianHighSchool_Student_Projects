@@ -1,0 +1,796 @@
+EESchema Schematic File Version 4
+LIBS:Placa alimentación cinta transportadora-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Connector_Generic:Conn_01x03 J5
+U 1 1 5D8A6E9D
+P 2775 1325
+F 0 "J5" V 2741 1137 50  0000 R CNN
+F 1 "IN Servo 1" H 3250 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 2775 1325 50  0001 C CNN
+F 3 "~" H 2775 1325 50  0001 C CNN
+	1    2775 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J7
+U 1 1 5D8A6F50
+P 3125 1325
+F 0 "J7" V 3091 1137 50  0000 R CNN
+F 1 "IN Servo 2" H 3600 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3125 1325 50  0001 C CNN
+F 3 "~" H 3125 1325 50  0001 C CNN
+	1    3125 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J9
+U 1 1 5D8A6F9D
+P 3475 1325
+F 0 "J9" V 3441 1137 50  0000 R CNN
+F 1 "IN Servo 3" H 3950 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3475 1325 50  0001 C CNN
+F 3 "~" H 3475 1325 50  0001 C CNN
+	1    3475 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J11
+U 1 1 5D8A701C
+P 3825 1325
+F 0 "J11" V 3791 1137 50  0000 R CNN
+F 1 "IN Servo 4" H 4300 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3825 1325 50  0001 C CNN
+F 3 "~" H 3825 1325 50  0001 C CNN
+	1    3825 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J13
+U 1 1 5D8A70B9
+P 4175 1325
+F 0 "J13" V 4141 1137 50  0000 R CNN
+F 1 "IN Servo 5" H 4650 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4175 1325 50  0001 C CNN
+F 3 "~" H 4175 1325 50  0001 C CNN
+	1    4175 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J15
+U 1 1 5D8A713A
+P 4525 1325
+F 0 "J15" V 4491 1137 50  0000 R CNN
+F 1 "IN Servo 6" H 5000 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4525 1325 50  0001 C CNN
+F 3 "~" H 4525 1325 50  0001 C CNN
+	1    4525 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J6
+U 1 1 5D8A7336
+P 2775 3125
+F 0 "J6" V 2648 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 1" H 2875 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 2775 3125 50  0001 C CNN
+F 3 "~" H 2775 3125 50  0001 C CNN
+	1    2775 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J8
+U 1 1 5D8A7415
+P 3125 3125
+F 0 "J8" V 2998 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 2" H 3225 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3125 3125 50  0001 C CNN
+F 3 "~" H 3125 3125 50  0001 C CNN
+	1    3125 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J10
+U 1 1 5D8A74C6
+P 3475 3125
+F 0 "J10" V 3348 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 3" H 3575 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3475 3125 50  0001 C CNN
+F 3 "~" H 3475 3125 50  0001 C CNN
+	1    3475 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J12
+U 1 1 5D8A7549
+P 3825 3125
+F 0 "J12" V 3698 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 4" H 3925 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3825 3125 50  0001 C CNN
+F 3 "~" H 3825 3125 50  0001 C CNN
+	1    3825 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J14
+U 1 1 5D8A7632
+P 4175 3125
+F 0 "J14" V 4048 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 5" H 4275 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4175 3125 50  0001 C CNN
+F 3 "~" H 4175 3125 50  0001 C CNN
+	1    4175 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J16
+U 1 1 5D8A76D3
+P 4525 3125
+F 0 "J16" V 4398 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 6" H 4625 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4525 3125 50  0001 C CNN
+F 3 "~" H 4525 3125 50  0001 C CNN
+	1    4525 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J18
+U 1 1 5D8A777A
+P 4900 3125
+F 0 "J18" V 4773 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 7" H 5000 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4900 3125 50  0001 C CNN
+F 3 "~" H 4900 3125 50  0001 C CNN
+	1    4900 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J20
+U 1 1 5D8A7AE6
+P 5250 3125
+F 0 "J20" V 5123 3305 50  0000 L CNN
+F 1 "IN Sensor de obstaculo 8" H 5350 3125 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 5250 3125 50  0001 C CNN
+F 3 "~" H 5250 3125 50  0001 C CNN
+	1    5250 3125
+	0    1    1    0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J17
+U 1 1 5D8A7D46
+P 4875 1325
+F 0 "J17" V 4841 1137 50  0000 R CNN
+F 1 "IN Servo 7" H 5350 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 4875 1325 50  0001 C CNN
+F 3 "~" H 4875 1325 50  0001 C CNN
+	1    4875 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x03 J19
+U 1 1 5D8A7DE5
+P 5225 1325
+F 0 "J19" V 5191 1137 50  0000 R CNN
+F 1 "IN Servo 8" H 5700 1325 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 5225 1325 50  0001 C CNN
+F 3 "~" H 5225 1325 50  0001 C CNN
+	1    5225 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x02 J1
+U 1 1 5D8A930C
+P 1675 1600
+F 0 "J1" H 1595 1275 50  0000 C CNN
+F 1 "5 V 30 A Fuente ATX u otra" H 1595 1366 50  0000 C CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Horizontal" H 1675 1600 50  0001 C CNN
+F 3 "~" H 1675 1600 50  0001 C CNN
+	1    1675 1600
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x08 J22
+U 1 1 5D8A9A06
+P 6450 1325
+F 0 "J22" V 6667 1271 50  0000 C CNN
+F 1 "OUT Servos" V 6576 1271 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" H 6450 1325 50  0001 C CNN
+F 3 "~" H 6450 1325 50  0001 C CNN
+	1    6450 1325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:+5V #PWR0101
+U 1 1 5D8A9ECD
+P 2075 1500
+F 0 "#PWR0101" H 2075 1350 50  0001 C CNN
+F 1 "+5V" V 2090 1628 50  0000 L CNN
+F 2 "" H 2075 1500 50  0001 C CNN
+F 3 "" H 2075 1500 50  0001 C CNN
+	1    2075 1500
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1875 1500 2075 1500
+$Comp
+L power:GNDREF #PWR0106
+U 1 1 5D8AA266
+P 2075 1600
+F 0 "#PWR0106" H 2075 1350 50  0001 C CNN
+F 1 "GNDREF" V 2080 1472 50  0000 R CNN
+F 2 "" H 2075 1600 50  0001 C CNN
+F 3 "" H 2075 1600 50  0001 C CNN
+	1    2075 1600
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1875 1600 2075 1600
+$Comp
+L power:+5V #PWR0107
+U 1 1 5D8AA6D8
+P 2775 1625
+F 0 "#PWR0107" H 2775 1475 50  0001 C CNN
+F 1 "+5V" H 2790 1798 50  0000 C CNN
+F 2 "" H 2775 1625 50  0001 C CNN
+F 3 "" H 2775 1625 50  0001 C CNN
+	1    2775 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0108
+U 1 1 5D8AA822
+P 3125 1625
+F 0 "#PWR0108" H 3125 1475 50  0001 C CNN
+F 1 "+5V" H 3140 1798 50  0000 C CNN
+F 2 "" H 3125 1625 50  0001 C CNN
+F 3 "" H 3125 1625 50  0001 C CNN
+	1    3125 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0109
+U 1 1 5D8AA89C
+P 3475 1625
+F 0 "#PWR0109" H 3475 1475 50  0001 C CNN
+F 1 "+5V" H 3490 1798 50  0000 C CNN
+F 2 "" H 3475 1625 50  0001 C CNN
+F 3 "" H 3475 1625 50  0001 C CNN
+	1    3475 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0110
+U 1 1 5D8AA916
+P 3825 1625
+F 0 "#PWR0110" H 3825 1475 50  0001 C CNN
+F 1 "+5V" H 3840 1798 50  0000 C CNN
+F 2 "" H 3825 1625 50  0001 C CNN
+F 3 "" H 3825 1625 50  0001 C CNN
+	1    3825 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0111
+U 1 1 5D8AA9FE
+P 4175 1625
+F 0 "#PWR0111" H 4175 1475 50  0001 C CNN
+F 1 "+5V" H 4190 1798 50  0000 C CNN
+F 2 "" H 4175 1625 50  0001 C CNN
+F 3 "" H 4175 1625 50  0001 C CNN
+	1    4175 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0112
+U 1 1 5D8AAA78
+P 4525 1625
+F 0 "#PWR0112" H 4525 1475 50  0001 C CNN
+F 1 "+5V" H 4540 1798 50  0000 C CNN
+F 2 "" H 4525 1625 50  0001 C CNN
+F 3 "" H 4525 1625 50  0001 C CNN
+	1    4525 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0113
+U 1 1 5D8AAAF2
+P 4875 1625
+F 0 "#PWR0113" H 4875 1475 50  0001 C CNN
+F 1 "+5V" H 4890 1798 50  0000 C CNN
+F 2 "" H 4875 1625 50  0001 C CNN
+F 3 "" H 4875 1625 50  0001 C CNN
+	1    4875 1625
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:+5V #PWR0114
+U 1 1 5D8AABC4
+P 5225 1625
+F 0 "#PWR0114" H 5225 1475 50  0001 C CNN
+F 1 "+5V" H 5240 1798 50  0000 C CNN
+F 2 "" H 5225 1625 50  0001 C CNN
+F 3 "" H 5225 1625 50  0001 C CNN
+	1    5225 1625
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2775 1525 2775 1625
+Wire Wire Line
+	3125 1525 3125 1625
+Wire Wire Line
+	3475 1525 3475 1625
+Wire Wire Line
+	3825 1525 3825 1625
+Wire Wire Line
+	4175 1525 4175 1625
+Wire Wire Line
+	4525 1525 4525 1625
+Wire Wire Line
+	4875 1525 4875 1625
+Wire Wire Line
+	5225 1525 5225 1625
+$Comp
+L power:GNDREF #PWR0115
+U 1 1 5D8AB195
+P 2675 1625
+F 0 "#PWR0115" H 2675 1375 50  0001 C CNN
+F 1 "GNDREF" H 2680 1452 50  0000 C CNN
+F 2 "" H 2675 1625 50  0001 C CNN
+F 3 "" H 2675 1625 50  0001 C CNN
+	1    2675 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0116
+U 1 1 5D8AB1E3
+P 3025 1625
+F 0 "#PWR0116" H 3025 1375 50  0001 C CNN
+F 1 "GNDREF" H 3030 1452 50  0000 C CNN
+F 2 "" H 3025 1625 50  0001 C CNN
+F 3 "" H 3025 1625 50  0001 C CNN
+	1    3025 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0117
+U 1 1 5D8AB231
+P 3375 1625
+F 0 "#PWR0117" H 3375 1375 50  0001 C CNN
+F 1 "GNDREF" H 3380 1452 50  0000 C CNN
+F 2 "" H 3375 1625 50  0001 C CNN
+F 3 "" H 3375 1625 50  0001 C CNN
+	1    3375 1625
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3375 1525 3375 1625
+Wire Wire Line
+	3025 1525 3025 1625
+Wire Wire Line
+	2675 1525 2675 1625
+$Comp
+L power:GNDREF #PWR0118
+U 1 1 5D8AB593
+P 3725 1625
+F 0 "#PWR0118" H 3725 1375 50  0001 C CNN
+F 1 "GNDREF" H 3730 1452 50  0000 C CNN
+F 2 "" H 3725 1625 50  0001 C CNN
+F 3 "" H 3725 1625 50  0001 C CNN
+	1    3725 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0119
+U 1 1 5D8AB5F7
+P 4075 1625
+F 0 "#PWR0119" H 4075 1375 50  0001 C CNN
+F 1 "GNDREF" H 4080 1452 50  0000 C CNN
+F 2 "" H 4075 1625 50  0001 C CNN
+F 3 "" H 4075 1625 50  0001 C CNN
+	1    4075 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0120
+U 1 1 5D8AB645
+P 4425 1625
+F 0 "#PWR0120" H 4425 1375 50  0001 C CNN
+F 1 "GNDREF" H 4430 1452 50  0000 C CNN
+F 2 "" H 4425 1625 50  0001 C CNN
+F 3 "" H 4425 1625 50  0001 C CNN
+	1    4425 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0121
+U 1 1 5D8AB693
+P 4775 1625
+F 0 "#PWR0121" H 4775 1375 50  0001 C CNN
+F 1 "GNDREF" H 4780 1452 50  0000 C CNN
+F 2 "" H 4775 1625 50  0001 C CNN
+F 3 "" H 4775 1625 50  0001 C CNN
+	1    4775 1625
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0122
+U 1 1 5D8AB739
+P 5125 1625
+F 0 "#PWR0122" H 5125 1375 50  0001 C CNN
+F 1 "GNDREF" H 5130 1452 50  0000 C CNN
+F 2 "" H 5125 1625 50  0001 C CNN
+F 3 "" H 5125 1625 50  0001 C CNN
+	1    5125 1625
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3725 1525 3725 1625
+Wire Wire Line
+	4075 1525 4075 1625
+Wire Wire Line
+	4425 1525 4425 1625
+Wire Wire Line
+	4775 1525 4775 1625
+Wire Wire Line
+	5125 1525 5125 1625
+Text GLabel 6150 1600 3    50   Input ~ 0
+Servo1
+Text GLabel 2875 1625 3    50   Input ~ 0
+Servo1
+Wire Wire Line
+	6150 1525 6150 1600
+Wire Wire Line
+	2875 1525 2875 1625
+Text GLabel 3225 1625 3    50   Input ~ 0
+Servo2
+Wire Wire Line
+	3225 1525 3225 1625
+Text GLabel 3575 1625 3    50   Input ~ 0
+Servo3
+Text GLabel 3925 1625 3    50   Input ~ 0
+Servo4
+Text GLabel 4275 1625 3    50   Input ~ 0
+Servo5
+Text GLabel 4625 1625 3    50   Input ~ 0
+Servo6
+Text GLabel 4975 1625 3    50   Input ~ 0
+Servo7
+Wire Wire Line
+	4975 1525 4975 1625
+Wire Wire Line
+	4625 1525 4625 1625
+Wire Wire Line
+	4275 1525 4275 1625
+Wire Wire Line
+	3925 1525 3925 1625
+Wire Wire Line
+	3575 1525 3575 1625
+Text GLabel 5325 1625 3    50   Input ~ 0
+Servo8
+Wire Wire Line
+	5325 1525 5325 1625
+Text GLabel 6250 1600 3    50   Input ~ 0
+Servo2
+Text GLabel 6350 1600 3    50   Input ~ 0
+Servo3
+Text GLabel 6450 1600 3    50   Input ~ 0
+Servo4
+Text GLabel 6550 1600 3    50   Input ~ 0
+Servo5
+Text GLabel 6650 1600 3    50   Input ~ 0
+Servo6
+Text GLabel 6750 1600 3    50   Input ~ 0
+Servo7
+Text GLabel 6850 1600 3    50   Input ~ 0
+Servo8
+Wire Wire Line
+	6250 1525 6250 1600
+Wire Wire Line
+	6350 1525 6350 1600
+Wire Wire Line
+	6450 1525 6450 1600
+Wire Wire Line
+	6550 1525 6550 1600
+Wire Wire Line
+	6650 1525 6650 1600
+Wire Wire Line
+	6750 1525 6750 1600
+Wire Wire Line
+	6850 1525 6850 1600
+$Comp
+L power:+5V #PWR0123
+U 1 1 5D8A86CD
+P 2875 2825
+F 0 "#PWR0123" H 2875 2675 50  0001 C CNN
+F 1 "+5V" H 2890 2998 50  0000 C CNN
+F 2 "" H 2875 2825 50  0001 C CNN
+F 3 "" H 2875 2825 50  0001 C CNN
+	1    2875 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0124
+U 1 1 5D8A884F
+P 3225 2825
+F 0 "#PWR0124" H 3225 2675 50  0001 C CNN
+F 1 "+5V" H 3240 2998 50  0000 C CNN
+F 2 "" H 3225 2825 50  0001 C CNN
+F 3 "" H 3225 2825 50  0001 C CNN
+	1    3225 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0125
+U 1 1 5D8A88C9
+P 3575 2825
+F 0 "#PWR0125" H 3575 2675 50  0001 C CNN
+F 1 "+5V" H 3590 2998 50  0000 C CNN
+F 2 "" H 3575 2825 50  0001 C CNN
+F 3 "" H 3575 2825 50  0001 C CNN
+	1    3575 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0126
+U 1 1 5D8A8917
+P 3925 2825
+F 0 "#PWR0126" H 3925 2675 50  0001 C CNN
+F 1 "+5V" H 3940 2998 50  0000 C CNN
+F 2 "" H 3925 2825 50  0001 C CNN
+F 3 "" H 3925 2825 50  0001 C CNN
+	1    3925 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0127
+U 1 1 5D8A897B
+P 4275 2825
+F 0 "#PWR0127" H 4275 2675 50  0001 C CNN
+F 1 "+5V" H 4290 2998 50  0000 C CNN
+F 2 "" H 4275 2825 50  0001 C CNN
+F 3 "" H 4275 2825 50  0001 C CNN
+	1    4275 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0128
+U 1 1 5D8A89C9
+P 4625 2825
+F 0 "#PWR0128" H 4625 2675 50  0001 C CNN
+F 1 "+5V" H 4640 2998 50  0000 C CNN
+F 2 "" H 4625 2825 50  0001 C CNN
+F 3 "" H 4625 2825 50  0001 C CNN
+	1    4625 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0129
+U 1 1 5D8A8A17
+P 5000 2825
+F 0 "#PWR0129" H 5000 2675 50  0001 C CNN
+F 1 "+5V" H 5015 2998 50  0000 C CNN
+F 2 "" H 5000 2825 50  0001 C CNN
+F 3 "" H 5000 2825 50  0001 C CNN
+	1    5000 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR0130
+U 1 1 5D8A8AA7
+P 5350 2825
+F 0 "#PWR0130" H 5350 2675 50  0001 C CNN
+F 1 "+5V" H 5365 2998 50  0000 C CNN
+F 2 "" H 5350 2825 50  0001 C CNN
+F 3 "" H 5350 2825 50  0001 C CNN
+	1    5350 2825
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5350 2825 5350 2925
+Wire Wire Line
+	5250 2825 5250 2925
+Wire Wire Line
+	5000 2825 5000 2925
+Wire Wire Line
+	4900 2825 4900 2925
+Wire Wire Line
+	4625 2825 4625 2925
+Wire Wire Line
+	4525 2825 4525 2925
+Wire Wire Line
+	4275 2825 4275 2925
+Wire Wire Line
+	4175 2825 4175 2925
+Wire Wire Line
+	3925 2825 3925 2925
+Wire Wire Line
+	3575 2825 3575 2925
+Wire Wire Line
+	3225 2825 3225 2925
+Wire Wire Line
+	2875 2825 2875 2925
+Wire Wire Line
+	2775 2925 2775 2825
+Wire Wire Line
+	3125 2825 3125 2925
+Wire Wire Line
+	3475 2825 3475 2925
+Wire Wire Line
+	3825 2825 3825 2925
+Text GLabel 2675 2825 1    50   Input ~ 0
+SensorObstaculo1
+Wire Wire Line
+	2675 2925 2675 2825
+Text GLabel 6850 2800 1    50   Input ~ 0
+SensorObstaculo1
+Text GLabel 6750 2800 1    50   Input ~ 0
+SensorObstaculo2
+Text GLabel 3025 2825 1    50   Input ~ 0
+SensorObstaculo2
+Wire Wire Line
+	3025 2825 3025 2925
+Text GLabel 3375 2825 1    50   Input ~ 0
+SensorObstaculo3
+Text GLabel 3725 2825 1    50   Input ~ 0
+SensorObstaculo4
+Wire Wire Line
+	3725 2825 3725 2925
+Wire Wire Line
+	3375 2825 3375 2925
+Text GLabel 4075 2825 1    50   Input ~ 0
+SensorObstaculo5
+Wire Wire Line
+	4075 2825 4075 2925
+Text GLabel 4425 2825 1    50   Input ~ 0
+SensorObstaculo6
+Wire Wire Line
+	4425 2825 4425 2925
+Text GLabel 4800 2825 1    50   Input ~ 0
+SensorObstaculo7
+Text GLabel 5150 2825 1    50   Input ~ 0
+SensorObstaculo8
+Wire Wire Line
+	5150 2825 5150 2925
+Wire Wire Line
+	4800 2825 4800 2925
+Text GLabel 6650 2800 1    50   Input ~ 0
+SensorObstaculo3
+Text GLabel 6550 2800 1    50   Input ~ 0
+SensorObstaculo4
+Text GLabel 6450 2800 1    50   Input ~ 0
+SensorObstaculo5
+Text GLabel 6350 2800 1    50   Input ~ 0
+SensorObstaculo6
+Text GLabel 6250 2800 1    50   Input ~ 0
+SensorObstaculo7
+Text GLabel 6150 2800 1    50   Input ~ 0
+SensorObstaculo8
+$Comp
+L Connector_Generic:Conn_01x08 J2
+U 1 1 5D9159B1
+P 6550 3150
+F 0 "J2" V 6674 3096 50  0000 C CNN
+F 1 "OUT Sensores de Obstaculos" V 6765 3096 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" H 6550 3150 50  0001 C CNN
+F 3 "~" H 6550 3150 50  0001 C CNN
+	1    6550 3150
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6150 2800 6150 2950
+Wire Wire Line
+	6250 2800 6250 2950
+Wire Wire Line
+	6350 2800 6350 2950
+Wire Wire Line
+	6450 2800 6450 2950
+Wire Wire Line
+	6550 2800 6550 2950
+Wire Wire Line
+	6650 2800 6650 2950
+Wire Wire Line
+	6750 2800 6750 2950
+Wire Wire Line
+	6850 2800 6850 2950
+$Comp
+L power:GNDREF #PWR0102
+U 1 1 5D92D4E4
+P 2775 2825
+F 0 "#PWR0102" H 2775 2575 50  0001 C CNN
+F 1 "GNDREF" H 2780 2652 50  0000 C CNN
+F 2 "" H 2775 2825 50  0001 C CNN
+F 3 "" H 2775 2825 50  0001 C CNN
+	1    2775 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0103
+U 1 1 5D92D57F
+P 3125 2825
+F 0 "#PWR0103" H 3125 2575 50  0001 C CNN
+F 1 "GNDREF" H 3130 2652 50  0000 C CNN
+F 2 "" H 3125 2825 50  0001 C CNN
+F 3 "" H 3125 2825 50  0001 C CNN
+	1    3125 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0104
+U 1 1 5D92D62E
+P 3475 2825
+F 0 "#PWR0104" H 3475 2575 50  0001 C CNN
+F 1 "GNDREF" H 3480 2652 50  0000 C CNN
+F 2 "" H 3475 2825 50  0001 C CNN
+F 3 "" H 3475 2825 50  0001 C CNN
+	1    3475 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0105
+U 1 1 5D92D6FF
+P 3825 2825
+F 0 "#PWR0105" H 3825 2575 50  0001 C CNN
+F 1 "GNDREF" H 3830 2652 50  0000 C CNN
+F 2 "" H 3825 2825 50  0001 C CNN
+F 3 "" H 3825 2825 50  0001 C CNN
+	1    3825 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0132
+U 1 1 5D92D7D6
+P 4175 2825
+F 0 "#PWR0132" H 4175 2575 50  0001 C CNN
+F 1 "GNDREF" H 4180 2652 50  0000 C CNN
+F 2 "" H 4175 2825 50  0001 C CNN
+F 3 "" H 4175 2825 50  0001 C CNN
+	1    4175 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0133
+U 1 1 5D92D8AD
+P 4525 2825
+F 0 "#PWR0133" H 4525 2575 50  0001 C CNN
+F 1 "GNDREF" H 4530 2652 50  0000 C CNN
+F 2 "" H 4525 2825 50  0001 C CNN
+F 3 "" H 4525 2825 50  0001 C CNN
+	1    4525 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0134
+U 1 1 5D92D984
+P 4900 2825
+F 0 "#PWR0134" H 4900 2575 50  0001 C CNN
+F 1 "GNDREF" H 4905 2652 50  0000 C CNN
+F 2 "" H 4900 2825 50  0001 C CNN
+F 3 "" H 4900 2825 50  0001 C CNN
+	1    4900 2825
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GNDREF #PWR0135
+U 1 1 5D92DA0B
+P 5250 2825
+F 0 "#PWR0135" H 5250 2575 50  0001 C CNN
+F 1 "GNDREF" H 5255 2652 50  0000 C CNN
+F 2 "" H 5250 2825 50  0001 C CNN
+F 3 "" H 5250 2825 50  0001 C CNN
+	1    5250 2825
+	-1   0    0    1   
+$EndComp
+$EndSCHEMATC

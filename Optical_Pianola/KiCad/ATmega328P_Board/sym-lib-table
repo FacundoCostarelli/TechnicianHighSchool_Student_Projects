@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name ATMEGA328-rescue)(type Legacy)(uri ${KIPRJMOD}/ATMEGA328-rescue.lib)(options "")(descr ""))
+)

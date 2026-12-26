@@ -1,0 +1,129 @@
+Cmp-Mod V01 Created by CvPcb (2013-07-07 BZR 4022)-stable date = 26/7/2018 16:58:57
+
+BeginCmp
+TimeStamp = /5B5A25E3;
+Reference = D1;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A25D4;
+Reference = D2;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A25C5;
+Reference = D3;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A25B6;
+Reference = D4;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A26F6;
+Reference = D5;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A26F0;
+Reference = D6;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A26EA;
+Reference = D7;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A26E4;
+Reference = D8;
+ValeurCmp = DIODE;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2642;
+Reference = P1;
+ValeurCmp = CONN_2;
+IdModule  = bornier2;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2716;
+Reference = P2;
+ValeurCmp = CONN_4;
+IdModule  = bornier4;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2606;
+Reference = R1;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2615;
+Reference = R2;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2624;
+Reference = R3;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2633;
+Reference = R4;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A26FC;
+Reference = R5;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2702;
+Reference = R6;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A2708;
+Reference = R7;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5B5A270E;
+Reference = R8;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+EndListe

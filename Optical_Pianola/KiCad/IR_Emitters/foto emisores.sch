@@ -1,0 +1,318 @@
+EESchema Schematic File Version 4
+LIBS:foto emisores-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date "26 jul 2018"
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L foto-emisores-rescue:DIODE D4
+U 1 1 5B5A25B6
+P 2550 1950
+F 0 "D4" H 2550 2050 40  0000 C CNN
+F 1 "DIODE" H 2550 1850 40  0000 C CNN
+F 2 "~" H 2550 1950 60  0000 C CNN
+F 3 "~" H 2550 1950 60  0000 C CNN
+	1    2550 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D3
+U 1 1 5B5A25C5
+P 2550 1700
+F 0 "D3" H 2550 1800 40  0000 C CNN
+F 1 "DIODE" H 2550 1600 40  0000 C CNN
+F 2 "~" H 2550 1700 60  0000 C CNN
+F 3 "~" H 2550 1700 60  0000 C CNN
+	1    2550 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D2
+U 1 1 5B5A25D4
+P 2550 1450
+F 0 "D2" H 2550 1550 40  0000 C CNN
+F 1 "DIODE" H 2550 1350 40  0000 C CNN
+F 2 "~" H 2550 1450 60  0000 C CNN
+F 3 "~" H 2550 1450 60  0000 C CNN
+	1    2550 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D1
+U 1 1 5B5A25E3
+P 2550 1200
+F 0 "D1" H 2550 1300 40  0000 C CNN
+F 1 "DIODE" H 2550 1100 40  0000 C CNN
+F 2 "~" H 2550 1200 60  0000 C CNN
+F 3 "~" H 2550 1200 60  0000 C CNN
+	1    2550 1200
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2606
+P 3250 1200
+F 0 "330ohm" V 3330 1200 40  0000 C CNN
+F 1 "R" V 3257 1201 40  0000 C CNN
+F 2 "~" V 3180 1200 30  0000 C CNN
+F 3 "~" H 3250 1200 30  0000 C CNN
+	1    3250 1200
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2615
+P 3250 1450
+F 0 "330ohm" V 3330 1450 40  0000 C CNN
+F 1 "R" V 3257 1451 40  0000 C CNN
+F 2 "~" V 3180 1450 30  0000 C CNN
+F 3 "~" H 3250 1450 30  0000 C CNN
+	1    3250 1450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2624
+P 3250 1700
+F 0 "330ohm" V 3330 1700 40  0000 C CNN
+F 1 "R" V 3257 1701 40  0000 C CNN
+F 2 "~" V 3180 1700 30  0000 C CNN
+F 3 "~" H 3250 1700 30  0000 C CNN
+	1    3250 1700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2633
+P 3250 1950
+F 0 "330ohm" V 3330 1950 40  0000 C CNN
+F 1 "R" V 3257 1951 40  0000 C CNN
+F 2 "~" V 3180 1950 30  0000 C CNN
+F 3 "~" H 3250 1950 30  0000 C CNN
+	1    3250 1950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:CONN_2 P1
+U 1 1 5B5A2642
+P 4500 1500
+F 0 "P1" V 4450 1500 40  0000 C CNN
+F 1 "CONN_2" V 4550 1500 40  0000 C CNN
+F 2 "" H 4500 1500 60  0000 C CNN
+F 3 "" H 4500 1500 60  0000 C CNN
+	1    4500 1500
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D8
+U 1 1 5B5A26E4
+P 2650 3200
+F 0 "D8" H 2650 3300 40  0000 C CNN
+F 1 "DIODE" H 2650 3100 40  0000 C CNN
+F 2 "~" H 2650 3200 60  0000 C CNN
+F 3 "~" H 2650 3200 60  0000 C CNN
+	1    2650 3200
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D7
+U 1 1 5B5A26EA
+P 2650 2950
+F 0 "D7" H 2650 3050 40  0000 C CNN
+F 1 "DIODE" H 2650 2850 40  0000 C CNN
+F 2 "~" H 2650 2950 60  0000 C CNN
+F 3 "~" H 2650 2950 60  0000 C CNN
+	1    2650 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D6
+U 1 1 5B5A26F0
+P 2650 2700
+F 0 "D6" H 2650 2800 40  0000 C CNN
+F 1 "DIODE" H 2650 2600 40  0000 C CNN
+F 2 "~" H 2650 2700 60  0000 C CNN
+F 3 "~" H 2650 2700 60  0000 C CNN
+	1    2650 2700
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:DIODE D5
+U 1 1 5B5A26F6
+P 2650 2450
+F 0 "D5" H 2650 2550 40  0000 C CNN
+F 1 "DIODE" H 2650 2350 40  0000 C CNN
+F 2 "~" H 2650 2450 60  0000 C CNN
+F 3 "~" H 2650 2450 60  0000 C CNN
+	1    2650 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A26FC
+P 3350 2450
+F 0 "330ohm" V 3430 2450 40  0000 C CNN
+F 1 "R" V 3357 2451 40  0000 C CNN
+F 2 "~" V 3280 2450 30  0000 C CNN
+F 3 "~" H 3350 2450 30  0000 C CNN
+	1    3350 2450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2702
+P 3350 2700
+F 0 "330ohm" V 3430 2700 40  0000 C CNN
+F 1 "R" V 3357 2701 40  0000 C CNN
+F 2 "~" V 3280 2700 30  0000 C CNN
+F 3 "~" H 3350 2700 30  0000 C CNN
+	1    3350 2700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A2708
+P 3350 2950
+F 0 "330ohm" V 3430 2950 40  0000 C CNN
+F 1 "R" V 3357 2951 40  0000 C CNN
+F 2 "~" V 3280 2950 30  0000 C CNN
+F 3 "~" H 3350 2950 30  0000 C CNN
+	1    3350 2950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:R 330ohm
+U 1 1 5B5A270E
+P 3350 3200
+F 0 "330ohm" V 3430 3200 40  0000 C CNN
+F 1 "R" V 3357 3201 40  0000 C CNN
+F 2 "~" V 3280 3200 30  0000 C CNN
+F 3 "~" H 3350 3200 30  0000 C CNN
+	1    3350 3200
+	0    -1   -1   0   
+$EndComp
+$Comp
+L foto-emisores-rescue:CONN_4 P2
+U 1 1 5B5A2716
+P 4650 2800
+F 0 "P2" V 4600 2800 50  0000 C CNN
+F 1 "CONN_4" V 4700 2800 50  0000 C CNN
+F 2 "" H 4650 2800 60  0000 C CNN
+F 3 "" H 4650 2800 60  0000 C CNN
+	1    4650 2800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2850 2450 3100 2450
+Wire Wire Line
+	2850 2700 3100 2700
+Wire Wire Line
+	2850 2950 3100 2950
+Wire Wire Line
+	2850 3200 3100 3200
+Wire Wire Line
+	2450 2450 2300 2450
+Wire Wire Line
+	2300 2450 2300 2700
+Wire Wire Line
+	2300 2700 2450 2700
+Wire Wire Line
+	2300 2950 2450 2950
+Connection ~ 2300 2700
+Wire Wire Line
+	2300 3200 2450 3200
+Connection ~ 2300 2950
+Wire Wire Line
+	3700 2850 3700 2950
+Wire Wire Line
+	3700 2950 3600 2950
+Wire Wire Line
+	4300 2650 4200 2650
+Wire Wire Line
+	4200 2650 4200 2450
+Wire Wire Line
+	4200 2450 3600 2450
+Wire Wire Line
+	4300 2750 4300 2700
+Wire Wire Line
+	3600 3200 4200 3200
+Wire Wire Line
+	4200 3200 4200 2750
+Wire Wire Line
+	4100 2750 4200 2750
+Wire Wire Line
+	3700 2850 4100 2850
+Wire Wire Line
+	4100 2850 4100 2750
+Connection ~ 4200 2750
+Wire Wire Line
+	3600 2700 4300 2700
+Connection ~ 4300 2700
+Wire Wire Line
+	4300 2850 4300 2950
+Wire Wire Line
+	4300 3350 2300 3350
+Connection ~ 2300 3200
+Connection ~ 4300 2950
+Wire Wire Line
+	4150 1600 3750 1600
+Wire Wire Line
+	3750 1600 3750 2150
+Wire Wire Line
+	3750 2150 2350 2150
+Wire Wire Line
+	2350 2150 2350 1950
+Connection ~ 2350 1950
+Connection ~ 2350 1700
+Connection ~ 2350 1450
+Wire Wire Line
+	2750 1200 3000 1200
+Wire Wire Line
+	2750 1450 3000 1450
+Wire Wire Line
+	2750 1700 3000 1700
+Wire Wire Line
+	2750 1950 3000 1950
+Wire Wire Line
+	4150 1400 3850 1400
+Wire Wire Line
+	3850 1400 3850 1200
+Wire Wire Line
+	3850 1200 3500 1200
+Wire Wire Line
+	3500 1200 3500 1450
+Connection ~ 3500 1450
+Connection ~ 3500 1700
+Wire Wire Line
+	2300 2700 2300 2950
+Wire Wire Line
+	2300 2950 2300 3200
+Wire Wire Line
+	4200 2750 4300 2750
+Wire Wire Line
+	4300 2700 4300 2650
+Wire Wire Line
+	2300 3200 2300 3350
+Wire Wire Line
+	4300 2950 4300 3350
+Wire Wire Line
+	2350 1950 2350 1700
+Wire Wire Line
+	2350 1700 2350 1450
+Wire Wire Line
+	2350 1450 2350 1200
+Wire Wire Line
+	3500 1450 3500 1700
+Wire Wire Line
+	3500 1700 3500 1950
+$EndSCHEMATC

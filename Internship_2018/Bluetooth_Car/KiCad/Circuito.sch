@@ -1,0 +1,1052 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:switches
+LIBS:relays
+LIBS:motors
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:Circuito-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L ATMEGA328P-PU U1
+U 1 1 5B2B9898
+P 3300 3700
+F 0 "U1" H 2550 4950 50  0000 L BNN
+F 1 "ATMEGA328P-PU" H 3700 2300 50  0000 L BNN
+F 2 "Housings_DIP:DIP-28_W7.62mm" H 3300 3700 50  0001 C CIN
+F 3 "" H 3300 3700 50  0001 C CNN
+	1    3300 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L L7805 U3
+U 1 1 5B2B9A79
+P 7250 1950
+F 0 "U3" H 7100 2075 50  0000 C CNN
+F 1 "L7805" H 7250 2075 50  0000 L CNN
+F 2 "TO_SOT_Packages_THT:TO-220-3_Vertical" H 7275 1800 50  0001 L CIN
+F 3 "" H 7250 1900 50  0001 C CNN
+	1    7250 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small CapE1
+U 1 1 5B2B9D90
+P 6700 2550
+F 0 "CapE1" H 6710 2620 50  0000 L CNN
+F 1 "10uf" H 6710 2470 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 6700 2550 50  0001 C CNN
+F 3 "" H 6700 2550 50  0001 C CNN
+	1    6700 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small CapC1
+U 1 1 5B2B9DC7
+P 6400 2550
+F 0 "CapC1" H 6410 2620 50  0000 L CNN
+F 1 "104 C" H 6410 2470 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 6400 2550 50  0001 C CNN
+F 3 "" H 6400 2550 50  0001 C CNN
+	1    6400 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L C_Small CapC2
+U 1 1 5B2B9E77
+P 7050 2550
+F 0 "CapC2" H 7060 2620 50  0000 L CNN
+F 1 "104" H 7060 2470 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 7050 2550 50  0001 C CNN
+F 3 "" H 7050 2550 50  0001 C CNN
+	1    7050 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR01
+U 1 1 5B2B9F14
+P 7350 2300
+F 0 "#PWR01" H 7350 2050 50  0001 C CNN
+F 1 "Earth" H 7350 2150 50  0001 C CNN
+F 2 "" H 7350 2300 50  0001 C CNN
+F 3 "" H 7350 2300 50  0001 C CNN
+	1    7350 2300
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R4
+U 1 1 5B2BAA0B
+P 5650 3800
+F 0 "R4" V 5730 3800 50  0000 C CNN
+F 1 "10k" V 5650 3800 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5580 3800 50  0001 C CNN
+F 3 "" H 5650 3800 50  0001 C CNN
+	1    5650 3800
+	0    1    1    0   
+$EndComp
+$Comp
+L Earth #PWR02
+U 1 1 5B2BAA4A
+P 5500 4350
+F 0 "#PWR02" H 5500 4100 50  0001 C CNN
+F 1 "Earth" H 5500 4200 50  0001 C CNN
+F 2 "" H 5500 4350 50  0001 C CNN
+F 3 "" H 5500 4350 50  0001 C CNN
+	1    5500 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_Push SW1
+U 1 1 5B2BAA9A
+P 5500 4050
+F 0 "SW1" H 5550 4150 50  0000 L CNN
+F 1 "SW_Push" H 5500 3990 50  0000 C CNN
+F 2 "Buttons_Switches_THT:SW_PUSH_6mm" H 5500 4250 50  0001 C CNN
+F 3 "" H 5500 4250 50  0001 C CNN
+	1    5500 4050
+	0    1    1    0   
+$EndComp
+$Comp
+L Crystal Y1
+U 1 1 5B2BB120
+P 5250 3250
+F 0 "Y1" H 5250 3400 50  0000 C CNN
+F 1 "Crystal" H 5250 3100 50  0000 C CNN
+F 2 "Crystals:Crystal_HC18-U_Vertical" H 5250 3250 50  0001 C CNN
+F 3 "" H 5250 3250 50  0001 C CNN
+	1    5250 3250
+	0    1    1    0   
+$EndComp
+$Comp
+L C C4
+U 1 1 5B2BB1E5
+P 5600 3100
+F 0 "C4" H 5625 3200 50  0000 L CNN
+F 1 "C" H 5625 3000 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 5638 2950 50  0001 C CNN
+F 3 "" H 5600 3100 50  0001 C CNN
+	1    5600 3100
+	0    1    1    0   
+$EndComp
+$Comp
+L C C5
+U 1 1 5B2BB347
+P 5600 3400
+F 0 "C5" H 5625 3500 50  0000 L CNN
+F 1 "C" H 5625 3300 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 5638 3250 50  0001 C CNN
+F 3 "" H 5600 3400 50  0001 C CNN
+	1    5600 3400
+	0    1    1    0   
+$EndComp
+$Comp
+L Earth #PWR03
+U 1 1 5B2BB376
+P 5900 3250
+F 0 "#PWR03" H 5900 3000 50  0001 C CNN
+F 1 "Earth" H 5900 3100 50  0001 C CNN
+F 2 "" H 5900 3250 50  0001 C CNN
+F 3 "" H 5900 3250 50  0001 C CNN
+	1    5900 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R2
+U 1 1 5B2BB74A
+P 5300 5450
+F 0 "R2" V 5380 5450 50  0000 C CNN
+F 1 "4,7kR" V 5300 5450 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5230 5450 50  0001 C CNN
+F 3 "" H 5300 5450 50  0001 C CNN
+	1    5300 5450
+	0    1    1    0   
+$EndComp
+$Comp
+L BC548 Q1
+U 1 1 5B2BB789
+P 5700 5450
+F 0 "Q1" H 5900 5525 50  0000 L CNN
+F 1 "BC548" H 5900 5450 50  0000 L CNN
+F 2 "TO_SOT_Packages_THT:TO-92_Inline_Wide" H 5900 5375 50  0001 L CIN
+F 3 "" H 5700 5450 50  0001 L CNN
+	1    5700 5450
+	1    0    0    -1  
+$EndComp
+$Comp
+L LED D2
+U 1 1 5B2BB7C8
+P 5800 5050
+F 0 "D2" H 5800 5150 50  0000 C CNN
+F 1 "LED" H 5800 4950 50  0000 C CNN
+F 2 "LEDs:LED_D3.0mm" H 5800 5050 50  0001 C CNN
+F 3 "" H 5800 5050 50  0001 C CNN
+	1    5800 5050
+	0    -1   -1   0   
+$EndComp
+$Comp
+L LED D4
+U 1 1 5B2BB86F
+P 6050 5050
+F 0 "D4" H 6050 5150 50  0000 C CNN
+F 1 "LED" H 6050 4950 50  0000 C CNN
+F 2 "LEDs:LED_D3.0mm" H 6050 5050 50  0001 C CNN
+F 3 "" H 6050 5050 50  0001 C CNN
+	1    6050 5050
+	0    -1   -1   0   
+$EndComp
+$Comp
+L R R8
+U 1 1 5B2BB8B8
+P 6050 4650
+F 0 "R8" V 6130 4650 50  0000 C CNN
+F 1 "330" V 6050 4650 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5980 4650 50  0001 C CNN
+F 3 "" H 6050 4650 50  0001 C CNN
+	1    6050 4650
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R6
+U 1 1 5B2BBA3A
+P 5800 4650
+F 0 "R6" V 5880 4650 50  0000 C CNN
+F 1 "330" V 5800 4650 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5730 4650 50  0001 C CNN
+F 3 "" H 5800 4650 50  0001 C CNN
+	1    5800 4650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR04
+U 1 1 5B2BC065
+P 5800 5850
+F 0 "#PWR04" H 5800 5600 50  0001 C CNN
+F 1 "Earth" H 5800 5700 50  0001 C CNN
+F 2 "" H 5800 5850 50  0001 C CNN
+F 3 "" H 5800 5850 50  0001 C CNN
+	1    5800 5850
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R10
+U 1 1 5B2BD12D
+P 7600 4050
+F 0 "R10" V 7680 4050 50  0000 C CNN
+F 1 "560" V 7600 4050 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 7530 4050 50  0001 C CNN
+F 3 "" H 7600 4050 50  0001 C CNN
+	1    7600 4050
+	0    1    1    0   
+$EndComp
+$Comp
+L BC548 Q2
+U 1 1 5B2BD170
+P 7350 3750
+F 0 "Q2" H 7550 3825 50  0000 L CNN
+F 1 "BC548" H 7550 3750 50  0000 L CNN
+F 2 "TO_SOT_Packages_THT:TO-92_Inline_Wide" H 7550 3675 50  0001 L CIN
+F 3 "" H 7350 3750 50  0001 L CNN
+	1    7350 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R9
+U 1 1 5B2BD1D9
+P 7000 3600
+F 0 "R9" V 7080 3600 50  0000 C CNN
+F 1 "1k" V 7000 3600 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 6930 3600 50  0001 C CNN
+F 3 "" H 7000 3600 50  0001 C CNN
+	1    7000 3600
+	1    0    0    -1  
+$EndComp
+$Comp
+L BC548 Q3
+U 1 1 5B2BD220
+P 7900 3750
+F 0 "Q3" H 8100 3825 50  0000 L CNN
+F 1 "BC548" H 8100 3750 50  0000 L CNN
+F 2 "TO_SOT_Packages_THT:TO-92_Inline_Wide" H 8100 3675 50  0001 L CIN
+F 3 "" H 7900 3750 50  0001 L CNN
+	1    7900 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L D_ALT D5
+U 1 1 5B2BD3E7
+P 8350 3150
+F 0 "D5" H 8350 3250 50  0000 C CNN
+F 1 "1N4148" H 8350 3050 50  0000 C CNN
+F 2 "Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal" H 8350 3150 50  0001 C CNN
+F 3 "" H 8350 3150 50  0001 C CNN
+	1    8350 3150
+	0    1    1    0   
+$EndComp
+$Comp
+L Motor_DC M3
+U 1 1 5B2BD541
+P 8000 3100
+F 0 "M3" H 8100 3200 50  0000 L CNN
+F 1 "Motor_DC" H 8100 2900 50  0000 L TNN
+F 2 "Connectors_Terminal_Blocks:TerminalBlock_bornier-2_P5.08mm" H 8000 3010 50  0001 C CNN
+F 3 "" H 8000 3010 50  0001 C CNN
+	1    8000 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR05
+U 1 1 5B2BD5F4
+P 8000 4100
+F 0 "#PWR05" H 8000 3850 50  0001 C CNN
+F 1 "Earth" H 8000 3950 50  0001 C CNN
+F 2 "" H 8000 4100 50  0001 C CNN
+F 3 "" H 8000 4100 50  0001 C CNN
+	1    8000 4100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x04 J1
+U 1 1 5B2C5623
+P 3350 6350
+F 0 "J1" H 3350 6550 50  0000 C CNN
+F 1 "Conn_01x04" H 3350 6050 50  0000 C CNN
+F 2 "Connectors_Terminal_Blocks:TerminalBlock_bornier-4_P5.08mm" H 3350 6350 50  0001 C CNN
+F 3 "" H 3350 6350 50  0001 C CNN
+	1    3350 6350
+	0    1    1    0   
+$EndComp
+$Comp
+L C C2
+U 1 1 5B2C57E7
+P 3650 5900
+F 0 "C2" H 3675 6000 50  0000 L CNN
+F 1 "104" H 3675 5800 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 3688 5750 50  0001 C CNN
+F 3 "" H 3650 5900 50  0001 C CNN
+	1    3650 5900
+	0    1    1    0   
+$EndComp
+$Comp
+L Earth #PWR06
+U 1 1 5B2C58CA
+P 3350 6050
+F 0 "#PWR06" H 3350 5800 50  0001 C CNN
+F 1 "Earth" H 3350 5900 50  0001 C CNN
+F 2 "" H 3350 6050 50  0001 C CNN
+F 3 "" H 3350 6050 50  0001 C CNN
+	1    3350 6050
+	-1   0    0    1   
+$EndComp
+$Comp
+L Conn_02x08_Counter_Clockwise J2
+U 1 1 5B2CCFEE
+P 3400 1100
+F 0 "J2" H 3450 1500 50  0000 C CNN
+F 1 "Conn_02x08_Counter_Clockwise" H 3450 600 50  0000 C CNN
+F 2 "Housings_DIP:DIP-16_W7.62mm" H 3400 1100 50  0001 C CNN
+F 3 "" H 3400 1100 50  0001 C CNN
+	1    3400 1100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR07
+U 1 1 5B2CD131
+P 2900 1400
+F 0 "#PWR07" H 2900 1150 50  0001 C CNN
+F 1 "Earth" H 2900 1250 50  0001 C CNN
+F 2 "" H 2900 1400 50  0001 C CNN
+F 3 "" H 2900 1400 50  0001 C CNN
+	1    2900 1400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Motor_DC M1
+U 1 1 5B2CD1A2
+P 2450 1050
+F 0 "M1" H 2550 1150 50  0000 L CNN
+F 1 "Motor_DC" H 2550 850 50  0000 L TNN
+F 2 "Connectors_Terminal_Blocks:TerminalBlock_bornier-2_P5.08mm" H 2450 960 50  0001 C CNN
+F 3 "" H 2450 960 50  0001 C CNN
+	1    2450 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Motor_DC M2
+U 1 1 5B2CD201
+P 4400 1050
+F 0 "M2" H 4500 1150 50  0000 L CNN
+F 1 "Motor_DC" H 4500 850 50  0000 L TNN
+F 2 "Connectors_Terminal_Blocks:TerminalBlock_bornier-2_P5.08mm" H 4400 960 50  0001 C CNN
+F 3 "" H 4400 960 50  0001 C CNN
+	1    4400 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR08
+U 1 1 5B2CD26C
+P 3900 1100
+F 0 "#PWR08" H 3900 850 50  0001 C CNN
+F 1 "Earth" H 3900 950 50  0001 C CNN
+F 2 "" H 3900 1100 50  0001 C CNN
+F 3 "" H 3900 1100 50  0001 C CNN
+	1    3900 1100
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C1
+U 1 1 5B2CD2C2
+P 2450 1700
+F 0 "C1" H 2475 1800 50  0000 L CNN
+F 1 "104CC" H 2475 1600 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 2488 1550 50  0001 C CNN
+F 3 "" H 2450 1700 50  0001 C CNN
+	1    2450 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L C C3
+U 1 1 5B2CD35F
+P 4100 700
+F 0 "C3" H 4125 800 50  0000 L CNN
+F 1 "104C" H 4125 600 50  0000 L CNN
+F 2 "Capacitors_THT:CP_Radial_Tantal_D5.5mm_P5.00mm" H 4138 550 50  0001 C CNN
+F 3 "" H 4100 700 50  0001 C CNN
+	1    4100 700 
+	0    1    1    0   
+$EndComp
+$Comp
+L R R3
+U 1 1 5B2D0574
+P 5850 1150
+F 0 "R3" V 5930 1150 50  0000 C CNN
+F 1 "330R" V 5850 1150 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5780 1150 50  0001 C CNN
+F 3 "" H 5850 1150 50  0001 C CNN
+	1    5850 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R7
+U 1 1 5B2D05F3
+P 5550 1150
+F 0 "R7" V 5630 1150 50  0000 C CNN
+F 1 "330" V 5550 1150 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 5480 1150 50  0001 C CNN
+F 3 "" H 5550 1150 50  0001 C CNN
+	1    5550 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L LED D1
+U 1 1 5B2D06AD
+P 5550 1550
+F 0 "D1" H 5550 1650 50  0000 C CNN
+F 1 "LED" H 5550 1450 50  0000 C CNN
+F 2 "LEDs:LED_D3.0mm" H 5550 1550 50  0001 C CNN
+F 3 "" H 5550 1550 50  0001 C CNN
+	1    5550 1550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L LED D3
+U 1 1 5B2D071A
+P 5850 1550
+F 0 "D3" H 5850 1650 50  0000 C CNN
+F 1 "LED" H 5850 1450 50  0000 C CNN
+F 2 "LEDs:LED_D3.0mm" H 5850 1550 50  0001 C CNN
+F 3 "" H 5850 1550 50  0001 C CNN
+	1    5850 1550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Earth #PWR09
+U 1 1 5B2D89FD
+P 2300 4850
+F 0 "#PWR09" H 2300 4600 50  0001 C CNN
+F 1 "Earth" H 2300 4700 50  0001 C CNN
+F 2 "" H 2300 4850 50  0001 C CNN
+F 3 "" H 2300 4850 50  0001 C CNN
+	1    2300 4850
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR010
+U 1 1 5B2EB019
+P 2450 2000
+F 0 "#PWR010" H 2450 1750 50  0001 C CNN
+F 1 "Earth" H 2450 1850 50  0001 C CNN
+F 2 "" H 2450 2000 50  0001 C CNN
+F 3 "" H 2450 2000 50  0001 C CNN
+	1    2450 2000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Earth #PWR011
+U 1 1 5B2EBDD5
+P 4400 700
+F 0 "#PWR011" H 4400 450 50  0001 C CNN
+F 1 "Earth" H 4400 550 50  0001 C CNN
+F 2 "" H 4400 700 50  0001 C CNN
+F 3 "" H 4400 700 50  0001 C CNN
+	1    4400 700 
+	0    -1   -1   0   
+$EndComp
+$Comp
+L R R1
+U 1 1 5B2E706E
+P 4900 1750
+F 0 "R1" V 4980 1750 50  0000 C CNN
+F 1 "4,7k" V 4900 1750 50  0000 C CNN
+F 2 "Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" V 4830 1750 50  0001 C CNN
+F 3 "" H 4900 1750 50  0001 C CNN
+	1    4900 1750
+	0    1    1    0   
+$EndComp
+$Comp
+L BC548 Q4
+U 1 1 5B2E711A
+P 5200 2050
+F 0 "Q4" H 5400 2125 50  0000 L CNN
+F 1 "BC548" H 5400 2050 50  0000 L CNN
+F 2 "TO_SOT_Packages_THT:TO-92_Inline_Wide" H 5400 1975 50  0001 L CIN
+F 3 "" H 5200 2050 50  0001 L CNN
+	1    5200 2050
+	1    0    0    -1  
+$EndComp
+$Comp
+L GNDREF #PWR012
+U 1 1 5B2E752B
+P 5300 2450
+F 0 "#PWR012" H 5300 2200 50  0001 C CNN
+F 1 "GNDREF" H 5300 2300 50  0000 C CNN
+F 2 "" H 5300 2450 50  0001 C CNN
+F 3 "" H 5300 2450 50  0001 C CNN
+	1    5300 2450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x02 J3
+U 1 1 5B2EABD7
+P 7950 1350
+F 0 "J3" H 7950 1450 50  0000 C CNN
+F 1 "Conn_01x02" H 7950 1150 50  0000 C CNN
+F 2 "Connectors_Terminal_Blocks:TerminalBlock_bornier-2_P5.08mm" H 7950 1350 50  0001 C CNN
+F 3 "" H 7950 1350 50  0001 C CNN
+	1    7950 1350
+	0    -1   -1   0   
+$EndComp
+$Comp
+L VCC #PWR014
+U 1 1 5B2C587A
+P 3450 5650
+F 0 "#PWR014" H 3450 5500 50  0001 C CNN
+F 1 "VCC" H 3450 5800 50  0000 C CNN
+F 2 "" H 3450 5650 50  0001 C CNN
+F 3 "" H 3450 5650 50  0001 C CNN
+	1    3450 5650
+	1    0    0    -1  
+$EndComp
+$Comp
+L VCC #PWR015
+U 1 1 5B2BC131
+P 5900 4400
+F 0 "#PWR015" H 5900 4250 50  0001 C CNN
+F 1 "VCC" H 5900 4550 50  0000 C CNN
+F 2 "" H 5900 4400 50  0001 C CNN
+F 3 "" H 5900 4400 50  0001 C CNN
+	1    5900 4400
+	1    0    0    -1  
+$EndComp
+$Comp
+L VCC #PWR016
+U 1 1 5B2BAC4C
+P 5800 3750
+F 0 "#PWR016" H 5800 3600 50  0001 C CNN
+F 1 "VCC" H 5800 3900 50  0000 C CNN
+F 2 "" H 5800 3750 50  0001 C CNN
+F 3 "" H 5800 3750 50  0001 C CNN
+	1    5800 3750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7250 2250 7350 2250
+Wire Wire Line
+	7350 2250 7350 2300
+Wire Wire Line
+	6400 2650 7050 2650
+Connection ~ 6700 2650
+Wire Wire Line
+	6950 2650 6950 2700
+Wire Wire Line
+	6950 2700 7500 2700
+Wire Wire Line
+	7500 2700 7500 2300
+Wire Wire Line
+	7500 2300 7350 2300
+Connection ~ 6950 2650
+Connection ~ 7350 2300
+Wire Wire Line
+	6950 2450 6950 1750
+Wire Wire Line
+	6950 1750 7950 1750
+Wire Wire Line
+	6400 2450 7050 2450
+Connection ~ 6700 2450
+Connection ~ 6950 1950
+Connection ~ 6950 2450
+Wire Wire Line
+	3450 5650 3450 6150
+Wire Wire Line
+	3350 6050 3350 6150
+Wire Wire Line
+	3250 6150 3250 5700
+Wire Wire Line
+	3250 5700 4550 5700
+Wire Wire Line
+	4550 5700 4550 4200
+Wire Wire Line
+	4550 4200 4300 4200
+Wire Wire Line
+	4300 4300 4500 4300
+Wire Wire Line
+	4500 4300 4500 5650
+Wire Wire Line
+	4500 5650 3550 5650
+Wire Wire Line
+	3550 5650 3550 5500
+Wire Wire Line
+	3550 5500 3400 5500
+Wire Wire Line
+	3400 5500 3400 5650
+Wire Wire Line
+	3400 5650 3150 5650
+Wire Wire Line
+	3150 5650 3150 6150
+Wire Wire Line
+	3450 5900 3500 5900
+Connection ~ 3450 5900
+Wire Wire Line
+	3800 5900 3800 6100
+Wire Wire Line
+	3800 6100 3350 6100
+Connection ~ 3350 6100
+Wire Wire Line
+	2400 4800 2400 4900
+Wire Wire Line
+	2300 4850 2400 4850
+Connection ~ 2400 4850
+Connection ~ 5650 900 
+Wire Wire Line
+	4300 2700 4350 2700
+Wire Wire Line
+	4350 2700 4350 2400
+Wire Wire Line
+	4350 2400 3000 2400
+Wire Wire Line
+	3000 2400 3000 1400
+Wire Wire Line
+	3000 1400 3200 1400
+Wire Wire Line
+	4300 2200 3100 2200
+Connection ~ 3100 1000
+Wire Wire Line
+	3700 900  3800 900 
+Wire Wire Line
+	3800 900  3800 2450
+Wire Wire Line
+	3800 2450 4550 2450
+Wire Wire Line
+	4550 2450 4550 2900
+Wire Wire Line
+	4550 2900 4300 2900
+Wire Wire Line
+	4300 3000 4500 3000
+Wire Wire Line
+	4500 3000 4500 2250
+Wire Wire Line
+	4500 2250 4350 2250
+Wire Wire Line
+	4350 2250 4350 1850
+Wire Wire Line
+	4300 3100 4600 3100
+Wire Wire Line
+	4600 3100 4600 2950
+Wire Wire Line
+	4600 2950 5000 2950
+Wire Wire Line
+	5000 2950 5000 2900
+Wire Wire Line
+	5000 2900 6750 2900
+Wire Wire Line
+	6750 2900 6750 3750
+Wire Wire Line
+	6750 3750 7150 3750
+Connection ~ 7000 3750
+Wire Wire Line
+	7450 3950 7450 4050
+Wire Wire Line
+	7750 4050 7750 3850
+Wire Wire Line
+	7750 3850 7700 3850
+Wire Wire Line
+	7700 3850 7700 3750
+Wire Wire Line
+	8000 3550 8000 3400
+Wire Wire Line
+	8000 3400 8350 3400
+Wire Wire Line
+	8350 3400 8350 3300
+Wire Wire Line
+	8350 2900 8350 3000
+Wire Wire Line
+	8000 2900 8350 2900
+Wire Wire Line
+	8150 2800 8150 2900
+Wire Wire Line
+	7250 2800 8150 2800
+Connection ~ 8150 2900
+Wire Wire Line
+	8000 3950 8000 4100
+Wire Wire Line
+	7450 3450 7450 3550
+Wire Wire Line
+	7000 3450 7450 3450
+Wire Wire Line
+	4300 3200 5000 3200
+Wire Wire Line
+	5000 3200 5000 3100
+Wire Wire Line
+	5000 3100 5450 3100
+Wire Wire Line
+	4300 3300 5000 3300
+Wire Wire Line
+	5000 3300 5000 3400
+Wire Wire Line
+	5000 3400 5450 3400
+Connection ~ 5250 3100
+Connection ~ 5250 3400
+Wire Wire Line
+	5750 3100 5750 3400
+Wire Wire Line
+	5750 3200 5900 3200
+Wire Wire Line
+	5900 3200 5900 3250
+Connection ~ 5750 3200
+Wire Wire Line
+	5500 3850 4700 3850
+Wire Wire Line
+	4700 3850 4700 4050
+Wire Wire Line
+	4700 4050 4300 4050
+Wire Wire Line
+	5500 3850 5500 3800
+Wire Wire Line
+	5800 3800 5800 3750
+Wire Wire Line
+	5500 4250 5500 4350
+Wire Wire Line
+	4300 4900 5100 4900
+Wire Wire Line
+	5100 4900 5100 5450
+Wire Wire Line
+	5100 5450 5150 5450
+Wire Wire Line
+	5450 5450 5500 5450
+Connection ~ 5900 4500
+Wire Wire Line
+	5800 5650 5800 5850
+Wire Wire Line
+	2950 800  3200 800 
+Wire Wire Line
+	2950 800  2950 650 
+Wire Wire Line
+	3900 1850 3900 1400
+Wire Wire Line
+	3050 800  3050 1850
+Connection ~ 3900 1850
+Connection ~ 3050 800 
+Wire Wire Line
+	3050 1850 3700 1850
+Wire Wire Line
+	3700 1850 3700 1500
+Wire Wire Line
+	3900 1400 3700 1400
+Wire Wire Line
+	4350 1850 3900 1850
+Wire Wire Line
+	3200 1100 3200 1200
+Wire Wire Line
+	3200 1200 2900 1200
+Wire Wire Line
+	2700 1000 3200 1000
+Wire Wire Line
+	2700 1000 2700 850 
+Wire Wire Line
+	2700 850  2450 850 
+Wire Wire Line
+	2450 1350 3200 1350
+Wire Wire Line
+	3200 1350 3200 1300
+Wire Wire Line
+	2150 1500 3200 1500
+Wire Wire Line
+	2450 1500 2450 1550
+Wire Wire Line
+	2450 1850 2450 2000
+Wire Wire Line
+	3700 1300 4250 1300
+Wire Wire Line
+	4250 1300 4250 1350
+Wire Wire Line
+	4250 1350 4400 1350
+Wire Wire Line
+	3750 1200 3700 1200
+Wire Wire Line
+	3750 1100 3750 1200
+Wire Wire Line
+	3750 1100 3700 1100
+Wire Wire Line
+	3750 1150 3850 1150
+Wire Wire Line
+	3850 1150 3850 1100
+Wire Wire Line
+	3850 1100 3900 1100
+Connection ~ 3750 1150
+Wire Wire Line
+	3700 1000 4200 1000
+Wire Wire Line
+	4200 1000 4200 850 
+Wire Wire Line
+	4200 850  4400 850 
+Wire Wire Line
+	3700 800  3700 700 
+Wire Wire Line
+	3700 700  3950 700 
+Wire Wire Line
+	3850 700  3850 600 
+Wire Wire Line
+	3850 600  3100 600 
+Wire Wire Line
+	3100 600  3100 650 
+Wire Wire Line
+	3100 650  2550 650 
+Connection ~ 3850 700 
+Wire Wire Line
+	4250 700  4400 700 
+Wire Wire Line
+	3100 2200 3100 1100
+Wire Wire Line
+	3100 1100 3150 1100
+Wire Wire Line
+	3150 1100 3150 900 
+Connection ~ 3150 900 
+Wire Wire Line
+	3150 900  3200 900 
+Wire Wire Line
+	2900 1200 2900 1400
+Wire Wire Line
+	5300 1700 5300 1850
+Wire Wire Line
+	5050 1750 5050 2000
+Wire Wire Line
+	5050 2000 5000 2000
+Wire Wire Line
+	5000 2000 5000 2050
+Wire Wire Line
+	4750 1750 4750 2600
+Wire Wire Line
+	4750 2600 4300 2600
+Connection ~ 4300 2600
+Wire Wire Line
+	4300 2800 4400 2800
+Wire Wire Line
+	4400 2800 4400 2300
+Wire Wire Line
+	4400 2300 4300 2300
+Wire Wire Line
+	4300 2300 4300 2200
+Wire Wire Line
+	5300 2250 5300 2450
+Wire Wire Line
+	7950 1750 7950 1550
+Wire Wire Line
+	8050 1550 8050 2000
+Wire Wire Line
+	2150 1500 2150 -100
+Wire Wire Line
+	2150 -100 7800 -100
+Connection ~ 2450 1500
+Wire Wire Line
+	7800 -100 7800 1750
+Connection ~ 7800 1750
+Wire Wire Line
+	5800 5250 5800 5200
+Wire Wire Line
+	5800 4500 6050 4500
+Wire Wire Line
+	5800 4800 5800 4900
+Wire Wire Line
+	6050 4800 6050 4900
+Wire Wire Line
+	6050 5200 6050 5250
+Wire Wire Line
+	6050 5250 5800 5250
+Wire Wire Line
+	5300 1700 5850 1700
+Connection ~ 5550 1700
+Wire Wire Line
+	5550 1400 5550 1300
+Wire Wire Line
+	5850 1400 5850 1300
+Wire Wire Line
+	5550 1000 5550 900 
+Wire Wire Line
+	5550 900  5850 900 
+Wire Wire Line
+	5850 900  5850 1000
+Wire Wire Line
+	4650 2400 6150 2400
+Wire Wire Line
+	4650 1900 4650 2400
+Wire Wire Line
+	2450 1900 4650 1900
+Connection ~ 2450 1900
+Connection ~ 5300 2400
+Wire Wire Line
+	6150 2400 6150 1700
+Wire Wire Line
+	6150 1700 8050 1700
+Connection ~ 8050 1700
+Wire Wire Line
+	7250 3450 7250 2800
+Connection ~ 7800 2800
+Connection ~ 7250 3450
+Connection ~ 2950 750 
+Wire Wire Line
+	5900 4500 5900 4400
+$Comp
+L VCC #PWR017
+U 1 1 5B2D078F
+P 5650 900
+F 0 "#PWR017" H 5650 750 50  0001 C CNN
+F 1 "VCC" H 5650 1050 50  0000 C CNN
+F 2 "" H 5650 900 50  0001 C CNN
+F 3 "" H 5650 900 50  0001 C CNN
+	1    5650 900 
+	1    0    0    -1  
+$EndComp
+$Comp
+L VCC #PWR018
+U 1 1 5B2CD0DF
+P 2950 650
+F 0 "#PWR018" H 2950 500 50  0001 C CNN
+F 1 "VCC" H 2950 800 50  0000 C CNN
+F 2 "" H 2950 650 50  0001 C CNN
+F 3 "" H 2950 650 50  0001 C CNN
+	1    2950 650 
+	1    0    0    -1  
+$EndComp
+$Comp
+L VCC #PWR019
+U 1 1 5B60B213
+P 7650 2550
+F 0 "#PWR019" H 7650 2400 50  0001 C CNN
+F 1 "VCC" H 7650 2700 50  0000 C CNN
+F 2 "" H 7650 2550 50  0001 C CNN
+F 3 "" H 7650 2550 50  0001 C CNN
+	1    7650 2550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7650 2550 7800 2550
+Connection ~ 7800 2550
+Wire Wire Line
+	7800 2550 7800 2800
+$Comp
+L VCC #PWR020
+U 1 1 5B60B4E1
+P 7750 1900
+F 0 "#PWR020" H 7750 1750 50  0001 C CNN
+F 1 "VCC" H 7750 2050 50  0000 C CNN
+F 2 "" H 7750 1900 50  0001 C CNN
+F 3 "" H 7750 1900 50  0001 C CNN
+	1    7750 1900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7550 1950 7750 1950
+Wire Wire Line
+	7750 1950 7750 1900
+Wire Wire Line
+	2550 650  2550 850 
+Connection ~ 2950 650 
+Connection ~ 2550 850 
+Wire Wire Line
+	2150 2900 2400 2900
+Wire Wire Line
+	2150 2450 2150 2900
+Wire Wire Line
+	2150 2600 2400 2600
+$Comp
+L VCC #PWR021
+U 1 1 5B60C124
+P 2150 2450
+F 0 "#PWR021" H 2150 2300 50  0001 C CNN
+F 1 "VCC" H 2150 2600 50  0000 C CNN
+F 2 "" H 2150 2450 50  0001 C CNN
+F 3 "" H 2150 2450 50  0001 C CNN
+	1    2150 2450
+	1    0    0    -1  
+$EndComp
+Connection ~ 2150 2600
+$Comp
+L GNDREF #PWR013
+U 1 1 5B2EB0AF
+P 8050 2000
+F 0 "#PWR013" H 8050 1750 50  0001 C CNN
+F 1 "GNDREF" H 8050 1850 50  0000 C CNN
+F 2 "" H 8050 2000 50  0001 C CNN
+F 3 "" H 8050 2000 50  0001 C CNN
+	1    8050 2000
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC

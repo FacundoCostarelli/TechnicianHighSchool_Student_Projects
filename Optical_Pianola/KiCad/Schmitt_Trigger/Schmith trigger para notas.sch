@@ -1,0 +1,693 @@
+EESchema Schematic File Version 4
+LIBS:Schmith trigger para notas-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L power:GNDREF #PWR0101
+U 1 1 5C5FA1DC
+P 5600 1900
+F 0 "#PWR0101" H 5600 1650 50  0001 C CNN
+F 1 "GNDREF" H 5605 1727 50  0000 C CNN
+F 2 "" H 5600 1900 50  0001 C CNN
+F 3 "" H 5600 1900 50  0001 C CNN
+	1    5600 1900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDREF #PWR0102
+U 1 1 5C5FA200
+P 4700 1800
+F 0 "#PWR0102" H 4700 1550 50  0001 C CNN
+F 1 "GNDREF" H 4705 1627 50  0000 C CNN
+F 2 "" H 4700 1800 50  0001 C CNN
+F 3 "" H 4700 1800 50  0001 C CNN
+	1    4700 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR0103
+U 1 1 5C5FA246
+P 5600 1800
+F 0 "#PWR0103" H 5600 1650 50  0001 C CNN
+F 1 "VCC" H 5617 1973 50  0000 C CNN
+F 2 "" H 5600 1800 50  0001 C CNN
+F 3 "" H 5600 1800 50  0001 C CNN
+	1    5600 1800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5600 1800 5400 1800
+Wire Wire Line
+	5400 1900 5600 1900
+$Comp
+L power:GNDREF #PWR0104
+U 1 1 5C5FA2A8
+P 4700 2700
+F 0 "#PWR0104" H 4700 2450 50  0001 C CNN
+F 1 "GNDREF" H 4705 2527 50  0000 C CNN
+F 2 "" H 4700 2700 50  0001 C CNN
+F 3 "" H 4700 2700 50  0001 C CNN
+	1    4700 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4900 2700 4700 2700
+$Comp
+L Connector:Conn_01x02_Male J9
+U 1 1 5C5FA320
+P 5000 1400
+F 0 "J9" V 5153 1213 50  0000 R CNN
+F 1 "5v" V 5062 1213 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 5000 1400 50  0001 C CNN
+F 3 "~" H 5000 1400 50  0001 C CNN
+	1    5000 1400
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:GNDREF #PWR0105
+U 1 1 5C5FA38F
+P 5150 1100
+F 0 "#PWR0105" H 5150 850 50  0001 C CNN
+F 1 "GNDREF" H 5155 927 50  0000 C CNN
+F 2 "" H 5150 1100 50  0001 C CNN
+F 3 "" H 5150 1100 50  0001 C CNN
+	1    5150 1100
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:VCC #PWR0106
+U 1 1 5C5FA3C0
+P 4950 1100
+F 0 "#PWR0106" H 4950 950 50  0001 C CNN
+F 1 "VCC" H 4967 1273 50  0000 C CNN
+F 2 "" H 4950 1100 50  0001 C CNN
+F 3 "" H 4950 1100 50  0001 C CNN
+	1    4950 1100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4950 1100 5000 1100
+Wire Wire Line
+	5000 1100 5000 1200
+Wire Wire Line
+	5150 1100 5100 1100
+Wire Wire Line
+	5100 1100 5100 1200
+Wire Wire Line
+	4900 1800 4700 1800
+Wire Wire Line
+	5400 2700 5400 2950
+Wire Wire Line
+	5500 3000 5500 2500
+Wire Wire Line
+	5500 2500 5400 2500
+Wire Wire Line
+	5600 3100 5600 2300
+Wire Wire Line
+	5600 2300 5400 2300
+Wire Wire Line
+	4300 3150 5700 3150
+Wire Wire Line
+	5700 3150 5700 2100
+Wire Wire Line
+	5700 2100 5400 2100
+Wire Wire Line
+	5400 2000 5750 2000
+Wire Wire Line
+	4750 2900 4750 2400
+Wire Wire Line
+	4750 2400 4900 2400
+Wire Wire Line
+	4900 2200 4650 2200
+Wire Wire Line
+	4650 2200 4650 3050
+Wire Wire Line
+	4850 3200 4850 2000
+Wire Wire Line
+	4850 2000 4900 2000
+$Comp
+L Connector_Generic:Conn_02x10_Counter_Clockwise J10
+U 1 1 5C5FA188
+P 5100 2200
+F 0 "J10" H 5150 2817 50  0000 C CNN
+F 1 "SN74LS244N" H 5150 2726 50  0000 C CNN
+F 2 "Package_DIP:DIP-20_W7.62mm_Socket_LongPads" H 5100 2200 50  0001 C CNN
+F 3 "~" H 5100 2200 50  0001 C CNN
+	1    5100 2200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4900 2600 4800 2600
+Wire Wire Line
+	4800 2600 4800 2800
+$Comp
+L Device:R R1
+U 1 1 5C6051A6
+P 2600 1500
+F 0 "R1" H 2670 1546 50  0000 L CNN
+F 1 "1k" H 2670 1455 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 1500 50  0001 C CNN
+F 3 "~" H 2600 1500 50  0001 C CNN
+	1    2600 1500
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R2
+U 1 1 5C60522A
+P 2600 1850
+F 0 "R2" H 2670 1896 50  0000 L CNN
+F 1 "1k" H 2670 1805 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 1850 50  0001 C CNN
+F 3 "~" H 2600 1850 50  0001 C CNN
+	1    2600 1850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R3
+U 1 1 5C605260
+P 2600 2200
+F 0 "R3" H 2670 2246 50  0000 L CNN
+F 1 "1k" H 2670 2155 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 2200 50  0001 C CNN
+F 3 "~" H 2600 2200 50  0001 C CNN
+	1    2600 2200
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R4
+U 1 1 5C60529C
+P 2600 2550
+F 0 "R4" H 2670 2596 50  0000 L CNN
+F 1 "1k" H 2670 2505 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 2550 50  0001 C CNN
+F 3 "~" H 2600 2550 50  0001 C CNN
+	1    2600 2550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R8
+U 1 1 5C6052D4
+P 2600 3950
+F 0 "R8" H 2670 3996 50  0000 L CNN
+F 1 "1k" H 2670 3905 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 3950 50  0001 C CNN
+F 3 "~" H 2600 3950 50  0001 C CNN
+	1    2600 3950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R7
+U 1 1 5C605324
+P 2600 3600
+F 0 "R7" H 2670 3646 50  0000 L CNN
+F 1 "1k" H 2670 3555 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 3600 50  0001 C CNN
+F 3 "~" H 2600 3600 50  0001 C CNN
+	1    2600 3600
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R6
+U 1 1 5C60538C
+P 2600 3250
+F 0 "R6" H 2670 3296 50  0000 L CNN
+F 1 "1k" H 2670 3205 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 3250 50  0001 C CNN
+F 3 "~" H 2600 3250 50  0001 C CNN
+	1    2600 3250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R5
+U 1 1 5C6053D2
+P 2600 2900
+F 0 "R5" H 2670 2946 50  0000 L CNN
+F 1 "1k" H 2670 2855 50  0000 L CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 2530 2900 50  0001 C CNN
+F 3 "~" H 2600 2900 50  0001 C CNN
+	1    2600 2900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:VCC #PWR0107
+U 1 1 5C61ACD2
+P 2250 2450
+F 0 "#PWR0107" H 2250 2300 50  0001 C CNN
+F 1 "VCC" H 2267 2623 50  0000 C CNN
+F 2 "" H 2250 2450 50  0001 C CNN
+F 3 "" H 2250 2450 50  0001 C CNN
+	1    2250 2450
+	0    -1   -1   0   
+$EndComp
+Connection ~ 2250 2450
+Wire Wire Line
+	4300 2100 4300 2050
+Wire Wire Line
+	4400 2300 4400 2200
+Wire Wire Line
+	4900 2500 4550 2500
+Wire Wire Line
+	4550 2500 4550 2350
+Wire Wire Line
+	4400 2300 4900 2300
+Wire Wire Line
+	4300 2100 4900 2100
+Wire Wire Line
+	4150 1900 4900 1900
+$Comp
+L power:GNDREF #PWR0108
+U 1 1 5C6A7E91
+P 4100 4200
+F 0 "#PWR0108" H 4100 3950 50  0001 C CNN
+F 1 "GNDREF" H 4105 4027 50  0000 C CNN
+F 2 "" H 4100 4200 50  0001 C CNN
+F 3 "" H 4100 4200 50  0001 C CNN
+	1    4100 4200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J1
+U 1 1 5C6CA289
+P 3700 1600
+F 0 "J1" H 3806 1878 50  0000 C CNN
+F 1 "Input1" H 3806 1787 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 1600 50  0001 C CNN
+F 3 "~" H 3700 1600 50  0001 C CNN
+	1    3700 1600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J2
+U 1 1 5C6CCBE8
+P 3700 1950
+F 0 "J2" H 3806 2228 50  0000 C CNN
+F 1 "Input2" H 3806 2137 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 1950 50  0001 C CNN
+F 3 "~" H 3700 1950 50  0001 C CNN
+	1    3700 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J3
+U 1 1 5C6CCC36
+P 3700 2300
+F 0 "J3" H 3806 2578 50  0000 C CNN
+F 1 "Input3" H 3806 2487 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 2300 50  0001 C CNN
+F 3 "~" H 3700 2300 50  0001 C CNN
+	1    3700 2300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J4
+U 1 1 5C6CCC88
+P 3700 2650
+F 0 "J4" H 3806 2928 50  0000 C CNN
+F 1 "Input4" H 3806 2837 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 2650 50  0001 C CNN
+F 3 "~" H 3700 2650 50  0001 C CNN
+	1    3700 2650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J5
+U 1 1 5C6CCCDC
+P 3700 3000
+F 0 "J5" H 3806 3278 50  0000 C CNN
+F 1 "Input5" H 3806 3187 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 3000 50  0001 C CNN
+F 3 "~" H 3700 3000 50  0001 C CNN
+	1    3700 3000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J6
+U 1 1 5C6CCD4E
+P 3700 3350
+F 0 "J6" H 3806 3628 50  0000 C CNN
+F 1 "Input6" H 3806 3537 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 3350 50  0001 C CNN
+F 3 "~" H 3700 3350 50  0001 C CNN
+	1    3700 3350
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J7
+U 1 1 5C6CCE41
+P 3700 3700
+F 0 "J7" H 3806 3978 50  0000 C CNN
+F 1 "Input7" H 3806 3887 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 3700 50  0001 C CNN
+F 3 "~" H 3700 3700 50  0001 C CNN
+	1    3700 3700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x03_Male J8
+U 1 1 5C6CCECB
+P 3700 4050
+F 0 "J8" H 3806 4328 50  0000 C CNN
+F 1 "Input8" H 3806 4237 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal" H 3700 4050 50  0001 C CNN
+F 3 "~" H 3700 4050 50  0001 C CNN
+	1    3700 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4150 1900 4150 1500
+Wire Wire Line
+	4150 1500 3900 1500
+Wire Wire Line
+	3900 1500 3900 1600
+Connection ~ 3900 1500
+Wire Wire Line
+	4050 2050 4050 1850
+Wire Wire Line
+	4050 1850 3900 1850
+Wire Wire Line
+	4050 2050 4300 2050
+Wire Wire Line
+	3900 1850 3900 1950
+Connection ~ 3900 1850
+Wire Wire Line
+	3900 2200 4400 2200
+Wire Wire Line
+	3900 2200 3900 2300
+Connection ~ 3900 2200
+Wire Wire Line
+	4050 2350 4050 2550
+Wire Wire Line
+	4050 2550 3900 2550
+Wire Wire Line
+	4050 2350 4550 2350
+Wire Wire Line
+	3900 2550 3900 2650
+Connection ~ 3900 2550
+Wire Wire Line
+	3950 2950 3950 2900
+Wire Wire Line
+	3950 2900 3900 2900
+Wire Wire Line
+	3950 2950 5400 2950
+Wire Wire Line
+	3900 3000 3900 2900
+Connection ~ 3900 2900
+Wire Wire Line
+	4000 3000 4000 3250
+Wire Wire Line
+	4000 3250 3900 3250
+Wire Wire Line
+	4000 3000 5500 3000
+Wire Wire Line
+	3900 3250 3900 3350
+Connection ~ 3900 3250
+Wire Wire Line
+	4050 3100 4050 3600
+Wire Wire Line
+	4050 3600 3900 3600
+Wire Wire Line
+	4050 3100 5600 3100
+Wire Wire Line
+	3900 3700 3900 3600
+Connection ~ 3900 3600
+Wire Wire Line
+	4300 3150 4300 3950
+Wire Wire Line
+	4300 3950 3900 3950
+Wire Wire Line
+	3900 3950 3900 4050
+Connection ~ 3900 3950
+Wire Wire Line
+	3900 4150 4100 4150
+Wire Wire Line
+	4100 4150 4100 4200
+Wire Wire Line
+	3900 3800 4100 3800
+Wire Wire Line
+	4100 3800 4100 4150
+Connection ~ 4100 4150
+Wire Wire Line
+	3900 3450 4100 3450
+Wire Wire Line
+	4100 3450 4100 3800
+Connection ~ 4100 3800
+Wire Wire Line
+	3900 3100 3950 3100
+Wire Wire Line
+	3950 3100 3950 3050
+Wire Wire Line
+	3950 3050 4100 3050
+Wire Wire Line
+	4100 3050 4100 3450
+Connection ~ 4100 3450
+Wire Wire Line
+	3900 2750 4100 2750
+Wire Wire Line
+	4100 2750 4100 3050
+Connection ~ 4100 3050
+Wire Wire Line
+	3900 2400 4100 2400
+Wire Wire Line
+	4100 2400 4100 2750
+Connection ~ 4100 2750
+Wire Wire Line
+	3900 2050 4000 2050
+Wire Wire Line
+	4000 2050 4000 2150
+Wire Wire Line
+	4000 2150 4100 2150
+Wire Wire Line
+	4100 2150 4100 2400
+Connection ~ 4100 2400
+Wire Wire Line
+	3900 1700 4100 1700
+Wire Wire Line
+	4100 1700 4100 2150
+Connection ~ 4100 2150
+Wire Wire Line
+	3900 3950 2750 3950
+Wire Wire Line
+	3900 3600 2750 3600
+Wire Wire Line
+	3900 3250 2750 3250
+Wire Wire Line
+	3900 2900 2750 2900
+Wire Wire Line
+	3900 2550 2750 2550
+Wire Wire Line
+	3900 2200 2750 2200
+Wire Wire Line
+	3900 1850 2750 1850
+Wire Wire Line
+	3900 1500 2750 1500
+Wire Wire Line
+	2250 2450 2250 2550
+Wire Wire Line
+	2450 1500 2250 1500
+Wire Wire Line
+	2250 1500 2250 1850
+Wire Wire Line
+	2450 1850 2250 1850
+Connection ~ 2250 1850
+Wire Wire Line
+	2250 1850 2250 2200
+Wire Wire Line
+	2250 2200 2450 2200
+Connection ~ 2250 2200
+Wire Wire Line
+	2250 2200 2250 2450
+Wire Wire Line
+	2450 2550 2250 2550
+Connection ~ 2250 2550
+Wire Wire Line
+	2250 2550 2250 2900
+Wire Wire Line
+	2450 2900 2250 2900
+Wire Wire Line
+	2250 2900 2250 3250
+Wire Wire Line
+	2250 3250 2450 3250
+Connection ~ 2250 2900
+Wire Wire Line
+	2250 3250 2250 3600
+Wire Wire Line
+	2250 3600 2450 3600
+Connection ~ 2250 3250
+Wire Wire Line
+	2250 3600 2250 3950
+Wire Wire Line
+	2250 3950 2450 3950
+Connection ~ 2250 3600
+$Comp
+L Connector:Conn_01x02_Male J11
+U 1 1 5C76BB83
+P 6600 1750
+F 0 "J11" H 6572 1630 50  0000 R CNN
+F 1 "Output1" H 6572 1721 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 1750 50  0001 C CNN
+F 3 "~" H 6600 1750 50  0001 C CNN
+	1    6600 1750
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J12
+U 1 1 5C76BC17
+P 6600 1950
+F 0 "J12" H 6572 1830 50  0000 R CNN
+F 1 "Output2" H 6572 1921 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 1950 50  0001 C CNN
+F 3 "~" H 6600 1950 50  0001 C CNN
+	1    6600 1950
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J13
+U 1 1 5C76BCAF
+P 6600 2150
+F 0 "J13" H 6572 2030 50  0000 R CNN
+F 1 "Output3" H 6572 2121 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 2150 50  0001 C CNN
+F 3 "~" H 6600 2150 50  0001 C CNN
+	1    6600 2150
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J14
+U 1 1 5C76BDB1
+P 6600 2350
+F 0 "J14" H 6572 2230 50  0000 R CNN
+F 1 "Output4" H 6572 2321 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 2350 50  0001 C CNN
+F 3 "~" H 6600 2350 50  0001 C CNN
+	1    6600 2350
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J15
+U 1 1 5C76BE47
+P 6600 2550
+F 0 "J15" H 6572 2430 50  0000 R CNN
+F 1 "Output5" H 6572 2521 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 2550 50  0001 C CNN
+F 3 "~" H 6600 2550 50  0001 C CNN
+	1    6600 2550
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J16
+U 1 1 5C76BECE
+P 6600 2750
+F 0 "J16" H 6572 2630 50  0000 R CNN
+F 1 "Output6" H 6572 2721 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 2750 50  0001 C CNN
+F 3 "~" H 6600 2750 50  0001 C CNN
+	1    6600 2750
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J17
+U 1 1 5C76BF9A
+P 6600 2950
+F 0 "J17" H 6572 2830 50  0000 R CNN
+F 1 "Output7" H 6572 2921 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 2950 50  0001 C CNN
+F 3 "~" H 6600 2950 50  0001 C CNN
+	1    6600 2950
+	-1   0    0    1   
+$EndComp
+$Comp
+L Connector:Conn_01x02_Male J18
+U 1 1 5C76C016
+P 6600 3150
+F 0 "J18" H 6572 3030 50  0000 R CNN
+F 1 "Output8" H 6572 3121 50  0000 R CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal" H 6600 3150 50  0001 C CNN
+F 3 "~" H 6600 3150 50  0001 C CNN
+	1    6600 3150
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6400 1650 6400 1750
+Wire Wire Line
+	5750 1650 6400 1650
+Wire Wire Line
+	5750 1650 5750 2000
+Connection ~ 6400 1650
+Wire Wire Line
+	6400 1850 6400 1950
+Wire Wire Line
+	5850 2200 5850 1850
+Wire Wire Line
+	5850 1850 6400 1850
+Wire Wire Line
+	5400 2200 5850 2200
+Connection ~ 6400 1850
+Wire Wire Line
+	6400 2050 6400 2150
+Wire Wire Line
+	6400 2050 6000 2050
+Wire Wire Line
+	6000 2050 6000 2400
+Wire Wire Line
+	5400 2400 6000 2400
+Connection ~ 6400 2050
+Wire Wire Line
+	6150 2600 6150 2250
+Wire Wire Line
+	6150 2250 6400 2250
+Wire Wire Line
+	5400 2600 6150 2600
+Wire Wire Line
+	6400 2250 6400 2350
+Connection ~ 6400 2250
+Wire Wire Line
+	6400 2450 6400 2550
+Wire Wire Line
+	6250 2800 6250 2450
+Wire Wire Line
+	6250 2450 6400 2450
+Wire Wire Line
+	4800 2800 6250 2800
+Connection ~ 6400 2450
+Wire Wire Line
+	6400 2650 6400 2750
+Wire Wire Line
+	6400 2650 6300 2650
+Wire Wire Line
+	6300 2650 6300 2900
+Wire Wire Line
+	4750 2900 6300 2900
+Connection ~ 6400 2650
+Wire Wire Line
+	6400 2850 6400 2950
+Wire Wire Line
+	6350 3050 6350 2850
+Wire Wire Line
+	6350 2850 6400 2850
+Wire Wire Line
+	4650 3050 6350 3050
+Connection ~ 6400 2850
+Wire Wire Line
+	6400 3050 6400 3100
+Wire Wire Line
+	6350 3200 6350 3100
+Wire Wire Line
+	6350 3100 6400 3100
+Wire Wire Line
+	4850 3200 6350 3200
+Connection ~ 6400 3100
+Wire Wire Line
+	6400 3100 6400 3150
+$EndSCHEMATC

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name zepellin-rescue)(type Legacy)(uri ${KIPRJMOD}/zepellin-rescue.lib)(options "")(descr ""))
+)

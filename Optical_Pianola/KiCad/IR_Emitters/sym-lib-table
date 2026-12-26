@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name foto-emisores-rescue)(type Legacy)(uri "${KIPRJMOD}/foto emisores-rescue.lib")(options "")(descr ""))
+)

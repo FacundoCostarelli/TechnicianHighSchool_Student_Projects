@@ -1,0 +1,227 @@
+Cmp-Mod V01 Created by CvPcb (2013-07-07 BZR 4022)-stable date = 27/04/2018 01:21:50 p.m.
+
+BeginCmp
+TimeStamp = /5ADA3418;
+Reference = C1;
+ValeurCmp = 100uf;
+IdModule  = C1;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3427;
+Reference = C2;
+ValeurCmp = 100uf;
+IdModule  = C1;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3436;
+Reference = C3;
+ValeurCmp = 1uf;
+IdModule  = C1;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C8D;
+Reference = D1;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C9C;
+Reference = D2;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CAB;
+Reference = D3;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CBA;
+Reference = D4;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C7E;
+Reference = D5;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C51;
+Reference = D6;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C60;
+Reference = D7;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3C6F;
+Reference = D8;
+ValeurCmp = LED;
+IdModule  = LED-5MM;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA4524;
+Reference = J1;
+ValeurCmp = ADC0808;
+IdModule  = DIP-28__600_ELL;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3613;
+Reference = K1;
+ValeurCmp = LM35;
+IdModule  = TO92;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3954;
+Reference = P1;
+ValeurCmp = CD4093;
+IdModule  = DIP-14__300_ELL;
+EndCmp
+
+BeginCmp
+TimeStamp = /5AE34E4C;
+Reference = P2;
+ValeurCmp = POWER;
+IdModule  = bornier2;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA33AF;
+Reference = R1;
+ValeurCmp = 1M;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3382;
+Reference = R2;
+ValeurCmp = 75;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3391;
+Reference = R3;
+ValeurCmp = 10k;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA33F4;
+Reference = R4;
+ValeurCmp = 100;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA33E5;
+Reference = R5;
+ValeurCmp = 10k;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA33A0;
+Reference = R6;
+ValeurCmp = 10k;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CF6;
+Reference = R7;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3D14;
+Reference = R8;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3D05;
+Reference = R9;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CE7;
+Reference = R10;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3D23;
+Reference = R11;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3D32;
+Reference = R12;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CD8;
+Reference = R13;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3CC9;
+Reference = R14;
+ValeurCmp = R;
+IdModule  = R3;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA4161;
+Reference = SW1;
+ValeurCmp = SW_PUSH;
+IdModule  = SW_PUSH_SMALL;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA349C;
+Reference = U1;
+ValeurCmp = LM324;
+IdModule  = DIP-14__300_ELL;
+EndCmp
+
+BeginCmp
+TimeStamp = /5ADA3373;
+Reference = X1;
+ValeurCmp = 500k Hz;
+IdModule  = C2;
+EndCmp
+
+EndListe

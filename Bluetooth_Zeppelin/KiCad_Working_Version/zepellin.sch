@@ -1,0 +1,463 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:zepellin-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L power:VCC #PWR0101
+U 1 1 5B803561
+P 6025 2175
+F 0 "#PWR0101" H 6025 2025 50  0001 C CNN
+F 1 "VCC" H 6025 2325 50  0000 C CNN
+F 2 "" H 6025 2175 50  0001 C CNN
+F 3 "" H 6025 2175 50  0001 C CNN
+	1    6025 2175
+	1    0    0    -1  
+$EndComp
+$Comp
+L zepellin-rescue:Motor_DC M3
+U 1 1 5B8035DF
+P 8000 2550
+F 0 "M3" H 8100 2650 50  0000 L CNN
+F 1 "Motor_DC" H 8100 2350 50  0000 L TNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" H 8000 2460 50  0001 C CNN
+F 3 "" H 8000 2460 50  0001 C CNN
+	1    8000 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L zepellin-rescue:Motor_DC M1
+U 1 1 5B803624
+P 7450 2550
+F 0 "M1" H 7550 2650 50  0000 L CNN
+F 1 "Motor_DC" H 7550 2350 50  0000 L TNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" H 7450 2460 50  0001 C CNN
+F 3 "" H 7450 2460 50  0001 C CNN
+	1    7450 2550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4725 2625 4750 2625
+Wire Wire Line
+	6375 2625 6650 2625
+$Comp
+L zepellin-rescue:Motor_DC M2
+U 1 1 5B8035A4
+P 7725 2550
+F 0 "M2" H 7825 2650 50  0000 L CNN
+F 1 "Motor_DC" H 7825 2350 50  0000 L TNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" H 7725 2460 50  0001 C CNN
+F 3 "" H 7725 2460 50  0001 C CNN
+	1    7725 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L zepellin-rescue:Conn_02x10_Counter_Clockwise J6
+U 1 1 5B80374B
+P 6075 3025
+F 0 "J6" H 6125 3525 50  0000 C CNN
+F 1 "Conn_02x10_Counter_Clockwise" H 6125 2425 50  0000 C CNN
+F 2 "Package_SO:SO-20_12.8x7.5mm_P1.27mm" H 6075 3025 50  0001 C CNN
+F 3 "" H 6075 3025 50  0001 C CNN
+	1    6075 3025
+	1    0    0    -1  
+$EndComp
+$Comp
+L zepellin-rescue:L7805 U1
+U 1 1 5B80419B
+P 4425 2400
+F 0 "U1" H 4275 2525 50  0000 C CNN
+F 1 "L7805" H 4425 2525 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-223-3_TabPin2" H 4450 2250 50  0001 L CIN
+F 3 "" H 4425 2350 50  0001 C CNN
+	1    4425 2400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Battery_Cell BT3
+U 1 1 5B804340
+P 3675 3075
+F 0 "BT3" H 3775 3175 50  0000 L CNN
+F 1 "Battery_Cell" H 3775 3075 50  0000 L CNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" V 3675 3135 50  0001 C CNN
+F 3 "" V 3675 3135 50  0001 C CNN
+	1    3675 3075
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Battery_Cell BT1
+U 1 1 5B804371
+P 3300 3075
+F 0 "BT1" H 3400 3175 50  0000 L CNN
+F 1 "Battery_Cell" H 3400 3075 50  0000 L CNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" V 3300 3135 50  0001 C CNN
+F 3 "" V 3300 3135 50  0001 C CNN
+	1    3300 3075
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Battery_Cell BT4
+U 1 1 5B8043A4
+P 3675 3550
+F 0 "BT4" H 3775 3650 50  0000 L CNN
+F 1 "Battery_Cell" H 3775 3550 50  0000 L CNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" V 3675 3610 50  0001 C CNN
+F 3 "" V 3675 3610 50  0001 C CNN
+	1    3675 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3300 2875 3675 2875
+Wire Wire Line
+	3675 3350 3675 3250
+Wire Wire Line
+	3300 3250 3675 3250
+Connection ~ 3675 3250
+Wire Wire Line
+	4725 2400 4725 2625
+$Comp
+L Device:C C2
+U 1 1 5B804D41
+P 4750 2950
+F 0 "C2" H 4775 3050 50  0000 L CNN
+F 1 "0.1uf" H 4775 2850 50  0000 L CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 4788 2800 50  0001 C CNN
+F 3 "" H 4750 2950 50  0001 C CNN
+	1    4750 2950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4750 2625 4750 2800
+Wire Wire Line
+	4750 3100 4425 3100
+$Comp
+L zepellin-rescue:Conn_01x01 J4
+U 1 1 5B805207
+P 5475 3425
+F 0 "J4" H 5475 3525 50  0000 C CNN
+F 1 "Conn_01x01" H 5475 3325 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x01_Pitch2.00mm" H 5475 3425 50  0001 C CNN
+F 3 "" H 5475 3425 50  0001 C CNN
+	1    5475 3425
+	-1   0    0    1   
+$EndComp
+$Comp
+L zepellin-rescue:Conn_01x01 J3
+U 1 1 5B80524E
+P 5500 2725
+F 0 "J3" H 5500 2825 50  0000 C CNN
+F 1 "Conn_01x01" H 5500 2625 50  0000 C CNN
+F 2 "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical" H 5500 2725 50  0001 C CNN
+F 3 "" H 5500 2725 50  0001 C CNN
+	1    5500 2725
+	-1   0    0    1   
+$EndComp
+$Comp
+L zepellin-rescue:Conn_01x01 J2
+U 1 1 5B805297
+P 7300 3425
+F 0 "J2" H 7300 3525 50  0000 C CNN
+F 1 "Conn_01x01" H 7300 3325 50  0000 C CNN
+F 2 "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical" H 7300 3425 50  0001 C CNN
+F 3 "" H 7300 3425 50  0001 C CNN
+	1    7300 3425
+	1    0    0    -1  
+$EndComp
+$Comp
+L zepellin-rescue:Conn_01x01 J1
+U 1 1 5B805310
+P 6850 2825
+F 0 "J1" H 6850 2925 50  0000 C CNN
+F 1 "Conn_01x01" H 6850 2725 50  0000 C CNN
+F 2 "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical" H 6850 2825 50  0001 C CNN
+F 3 "" H 6850 2825 50  0001 C CNN
+	1    6850 2825
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:Earth #PWR0104
+U 1 1 5B8844CE
+P 3500 3750
+F 0 "#PWR0104" H 3500 3500 50  0001 C CNN
+F 1 "Earth" H 3500 3600 50  0001 C CNN
+F 2 "" H 3500 3750 50  0001 C CNN
+F 3 "" H 3500 3750 50  0001 C CNN
+	1    3500 3750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3675 3250 3675 3175
+Wire Wire Line
+	3300 3250 3300 3175
+$Comp
+L Device:Battery_Cell BT2
+U 1 1 5B8043EB
+P 3300 3550
+F 0 "BT2" H 3400 3650 50  0000 L CNN
+F 1 "Battery_Cell" H 3400 3550 50  0000 L CNN
+F 2 "Connectors_Molex:Molex_KK-6410-02_02x2.54mm_Straight" V 3300 3610 50  0001 C CNN
+F 3 "" V 3300 3610 50  0001 C CNN
+	1    3300 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3300 3350 3300 3250
+Connection ~ 3300 3250
+Wire Wire Line
+	3675 3650 3500 3650
+Wire Wire Line
+	3500 3650 3500 3750
+Connection ~ 3500 3650
+Wire Wire Line
+	3500 3650 3300 3650
+$Comp
+L Device:C C1
+U 1 1 5B804CD4
+P 4000 2950
+F 0 "C1" H 4025 3050 50  0000 L CNN
+F 1 "0.33uf" H 4025 2850 50  0000 L CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 4038 2800 50  0001 C CNN
+F 3 "" H 4000 2950 50  0001 C CNN
+	1    4000 2950
+	1    0    0    -1  
+$EndComp
+Connection ~ 4425 3100
+Wire Wire Line
+	4425 2700 4425 3100
+Wire Wire Line
+	4125 2400 4000 2400
+Wire Wire Line
+	4000 2400 4000 2800
+Wire Wire Line
+	4000 2800 3775 2800
+Wire Wire Line
+	3775 2800 3775 2875
+Wire Wire Line
+	3775 2875 3675 2875
+Connection ~ 4000 2800
+Connection ~ 3675 2875
+Wire Wire Line
+	4000 3100 4425 3100
+$Comp
+L power:Earth #PWR0102
+U 1 1 5B9DBD62
+P 4425 3500
+F 0 "#PWR0102" H 4425 3250 50  0001 C CNN
+F 1 "Earth" H 4425 3350 50  0001 C CNN
+F 2 "" H 4425 3500 50  0001 C CNN
+F 3 "~" H 4425 3500 50  0001 C CNN
+	1    4425 3500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4425 3100 4425 3500
+Wire Wire Line
+	7725 2350 7725 2300
+Wire Wire Line
+	8000 2350 8000 2200
+Wire Wire Line
+	5875 2825 5750 2825
+Wire Wire Line
+	5750 2825 5750 2350
+Wire Wire Line
+	5750 2350 7450 2350
+Wire Wire Line
+	3675 3250 5175 3250
+Wire Wire Line
+	5875 2925 5700 2925
+Wire Wire Line
+	5700 2925 5700 3025
+Wire Wire Line
+	5700 3025 5875 3025
+Wire Wire Line
+	5700 3025 5700 3125
+Wire Wire Line
+	5700 3125 5875 3125
+Connection ~ 5700 3025
+Wire Wire Line
+	5700 3125 5700 3225
+Wire Wire Line
+	5700 3225 5875 3225
+Connection ~ 5700 3125
+Wire Wire Line
+	6375 2925 6550 2925
+Wire Wire Line
+	6550 2925 6550 3025
+Wire Wire Line
+	6550 3025 6375 3025
+Wire Wire Line
+	6550 3025 6550 3125
+Wire Wire Line
+	6550 3125 6375 3125
+Connection ~ 6550 3025
+Wire Wire Line
+	6375 3225 6550 3225
+Wire Wire Line
+	6550 3225 6550 3125
+Connection ~ 6550 3125
+Wire Wire Line
+	5875 3325 5550 3325
+Wire Wire Line
+	5550 3325 5550 3800
+Wire Wire Line
+	5550 3800 7450 3800
+Wire Wire Line
+	7450 3800 7450 2850
+$Comp
+L power:Earth #PWR0103
+U 1 1 5BA16F91
+P 7725 2975
+F 0 "#PWR0103" H 7725 2725 50  0001 C CNN
+F 1 "Earth" H 7725 2825 50  0001 C CNN
+F 2 "" H 7725 2975 50  0001 C CNN
+F 3 "~" H 7725 2975 50  0001 C CNN
+	1    7725 2975
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7725 2850 7725 2975
+$Comp
+L power:VCC #PWR0105
+U 1 1 5BA185EB
+P 6800 3625
+F 0 "#PWR0105" H 6800 3475 50  0001 C CNN
+F 1 "VCC" H 6800 3775 50  0000 C CNN
+F 2 "" H 6800 3625 50  0001 C CNN
+F 3 "" H 6800 3625 50  0001 C CNN
+	1    6800 3625
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6800 3625 6375 3625
+Wire Wire Line
+	6375 3625 6375 3525
+Wire Wire Line
+	7725 2300 7250 2300
+Wire Wire Line
+	7250 2300 7250 2725
+Wire Wire Line
+	6375 2725 7250 2725
+Wire Wire Line
+	8000 2200 8200 2200
+Wire Wire Line
+	8200 2200 8200 3325
+Wire Wire Line
+	8200 3325 6375 3325
+Wire Wire Line
+	8000 2850 8000 2975
+Wire Wire Line
+	8000 2975 7725 2975
+Connection ~ 7725 2975
+$Comp
+L power:Earth #PWR0106
+U 1 1 5BA1FA31
+P 6700 3075
+F 0 "#PWR0106" H 6700 2825 50  0001 C CNN
+F 1 "Earth" H 6700 2925 50  0001 C CNN
+F 2 "" H 6700 3075 50  0001 C CNN
+F 3 "~" H 6700 3075 50  0001 C CNN
+	1    6700 3075
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:Earth #PWR0107
+U 1 1 5BA1FA71
+P 5475 3100
+F 0 "#PWR0107" H 5475 2850 50  0001 C CNN
+F 1 "Earth" H 5475 2950 50  0001 C CNN
+F 2 "" H 5475 3100 50  0001 C CNN
+F 3 "~" H 5475 3100 50  0001 C CNN
+	1    5475 3100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6550 3025 6700 3025
+Wire Wire Line
+	6700 3025 6700 3075
+Wire Wire Line
+	5700 3025 5475 3025
+Wire Wire Line
+	5475 3025 5475 3100
+Wire Wire Line
+	5875 3525 5725 3525
+Wire Wire Line
+	5725 3525 5725 3550
+Wire Wire Line
+	5725 3550 5175 3550
+Wire Wire Line
+	5175 3550 5175 3250
+Wire Wire Line
+	6375 2825 6650 2825
+Wire Wire Line
+	7100 3425 6375 3425
+Wire Wire Line
+	5875 2725 5700 2725
+Wire Wire Line
+	5675 3425 5875 3425
+Wire Wire Line
+	5875 2625 5875 2175
+Wire Wire Line
+	5875 2175 6025 2175
+Wire Wire Line
+	6650 2175 6025 2175
+Wire Wire Line
+	6650 2175 6650 2625
+Connection ~ 6025 2175
+Wire Wire Line
+	4750 2625 5350 2625
+Wire Wire Line
+	5350 2625 5350 2175
+Wire Wire Line
+	5350 2175 5875 2175
+Connection ~ 4750 2625
+Connection ~ 5875 2175
+$Comp
+L Device:Jumper JP1
+U 1 1 5BA40306
+P 8450 4000
+F 0 "JP1" H 8450 4264 50  0000 C CNN
+F 1 "Jumper" H 8450 4173 50  0000 C CNN
+F 2 "Resistors_SMD:R_1206_HandSoldering" H 8450 4000 50  0001 C CNN
+F 3 "~" H 8450 4000 50  0001 C CNN
+	1    8450 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:VCC #PWR0108
+U 1 1 5BA40406
+P 8100 4000
+F 0 "#PWR0108" H 8100 3850 50  0001 C CNN
+F 1 "VCC" H 8100 4150 50  0000 C CNN
+F 2 "" H 8100 4000 50  0001 C CNN
+F 3 "" H 8100 4000 50  0001 C CNN
+	1    8100 4000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:VCC #PWR0109
+U 1 1 5BA404B1
+P 8800 4000
+F 0 "#PWR0109" H 8800 3850 50  0001 C CNN
+F 1 "VCC" H 8800 4150 50  0000 C CNN
+F 2 "" H 8800 4000 50  0001 C CNN
+F 3 "" H 8800 4000 50  0001 C CNN
+	1    8800 4000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	8800 4000 8750 4000
+Wire Wire Line
+	8150 4000 8100 4000
+$EndSCHEMATC

@@ -1,0 +1,388 @@
+EESchema Schematic File Version 4
+LIBS:placa motor pap-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date "29 may 2018"
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L placa-motor-pap-rescue:DIL16 P1
+U 1 1 5B0D58C2
+P 4900 3300
+F 0 "P1" H 4900 3750 60  0000 C CNN
+F 1 "L293D" V 4900 3300 50  0000 C CNN
+F 2 "~" H 4900 3300 60  0000 C CNN
+F 3 "~" H 4900 3300 60  0000 C CNN
+	1    4900 3300
+	1    0    0    -1  
+$EndComp
+$Comp
+L placa-motor-pap-rescue:R R1
+U 1 1 5B0D58D1
+P 2450 2900
+F 0 "R1" V 2530 2900 40  0000 C CNN
+F 1 "1k" V 2457 2901 40  0000 C CNN
+F 2 "~" V 2380 2900 30  0000 C CNN
+F 3 "~" H 2450 2900 30  0000 C CNN
+	1    2450 2900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L placa-motor-pap-rescue:R R4
+U 1 1 5B0D58ED
+P 6850 2900
+F 0 "R4" V 6930 2900 40  0000 C CNN
+F 1 "1k" V 6857 2901 40  0000 C CNN
+F 2 "~" V 6780 2900 30  0000 C CNN
+F 3 "~" H 6850 2900 30  0000 C CNN
+	1    6850 2900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L placa-motor-pap-rescue:R R2
+U 1 1 5B0D58FC
+P 3950 3200
+F 0 "R2" V 4030 3200 40  0000 C CNN
+F 1 "10k" V 3957 3201 40  0000 C CNN
+F 2 "~" V 3880 3200 30  0000 C CNN
+F 3 "~" H 3950 3200 30  0000 C CNN
+	1    3950 3200
+	1    0    0    -1  
+$EndComp
+$Comp
+L placa-motor-pap-rescue:R R3
+U 1 1 5B0D590B
+P 5800 3200
+F 0 "R3" V 5880 3200 40  0000 C CNN
+F 1 "10k" V 5807 3201 40  0000 C CNN
+F 2 "~" V 5730 3200 30  0000 C CNN
+F 3 "~" H 5800 3200 30  0000 C CNN
+	1    5800 3200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3950 2950 4500 2950
+Wire Wire Line
+	3950 3450 3950 3550
+Wire Wire Line
+	3750 3550 3950 3550
+Wire Wire Line
+	5250 2950 5350 2950
+Wire Wire Line
+	5800 3450 5500 3450
+Wire Wire Line
+	5500 3450 5500 3550
+Wire Wire Line
+	5250 3550 5500 3550
+Wire Wire Line
+	2700 2900 2950 2900
+$Comp
+L placa-motor-pap-rescue:GND #PWR1
+U 1 1 5B0D5AB7
+P 3250 3800
+F 0 "#PWR1" H 3250 3800 30  0001 C CNN
+F 1 "GND" H 3250 3730 30  0001 C CNN
+F 2 "" H 3250 3800 60  0000 C CNN
+F 3 "" H 3250 3800 60  0000 C CNN
+	1    3250 3800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3250 2700 3750 2700
+Wire Wire Line
+	3750 2700 3750 3550
+Connection ~ 3950 3550
+Wire Wire Line
+	6150 3550 6150 2700
+Connection ~ 5500 3550
+Wire Wire Line
+	7550 3800 3350 3800
+Wire Wire Line
+	3350 3800 3350 3700
+Wire Wire Line
+	3350 3700 3250 3700
+Connection ~ 3250 3700
+$Comp
+L placa-motor-pap-rescue:CONN_1 control2
+U 1 1 5B0D5B3F
+P 6650 2300
+F 0 "control2" H 6730 2300 40  0000 L CNN
+F 1 "CONN_1" H 6650 2355 30  0001 C CNN
+F 2 "~" H 6650 2300 60  0000 C CNN
+F 3 "~" H 6650 2300 60  0000 C CNN
+	1    6650 2300
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	6600 2900 6600 2800
+Wire Wire Line
+	6600 2450 6650 2450
+Wire Wire Line
+	5250 3050 6550 3050
+Wire Wire Line
+	6550 3050 6550 2800
+Wire Wire Line
+	6550 2800 6600 2800
+Connection ~ 6600 2800
+$Comp
+L placa-motor-pap-rescue:CONN_1 control1
+U 1 1 5B0D5BC9
+P 2150 2450
+F 0 "control1" H 2230 2450 40  0000 L CNN
+F 1 "CONN_1" H 2150 2505 30  0001 C CNN
+F 2 "~" H 2150 2450 60  0000 C CNN
+F 3 "~" H 2150 2450 60  0000 C CNN
+	1    2150 2450
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2150 2600 2150 2700
+Wire Wire Line
+	2150 2900 2200 2900
+Wire Wire Line
+	4550 3050 4300 3050
+Wire Wire Line
+	4300 3050 4300 2500
+Wire Wire Line
+	4300 2500 2350 2500
+Wire Wire Line
+	2350 2500 2350 2700
+Wire Wire Line
+	2350 2700 2150 2700
+Connection ~ 2150 2700
+Wire Wire Line
+	4550 3650 4400 3650
+Wire Wire Line
+	4400 3650 4400 2800
+Wire Wire Line
+	4400 2800 5500 2800
+Wire Wire Line
+	5500 2800 5500 2950
+Connection ~ 5500 2950
+Wire Wire Line
+	5250 3650 5400 3650
+Wire Wire Line
+	5400 3650 5400 2950
+Connection ~ 5400 2950
+Wire Wire Line
+	4500 2950 4500 2650
+Wire Wire Line
+	4500 2650 5350 2650
+Wire Wire Line
+	5350 2100 5350 2150
+Connection ~ 5350 2950
+Connection ~ 4500 2950
+Connection ~ 5350 2650
+$Comp
+L placa-motor-pap-rescue:CONN_1 VCC5V1
+U 1 1 5B0D5CC8
+P 5350 1950
+F 0 "VCC5V1" H 5430 1950 40  0000 L CNN
+F 1 "CONN_1" H 5350 2005 30  0001 C CNN
+F 2 "~" H 5350 1950 60  0000 C CNN
+F 3 "~" H 5350 1950 60  0000 C CNN
+	1    5350 1950
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4450 3200 4100 3200
+Wire Wire Line
+	4100 3200 4100 3650
+Wire Wire Line
+	4100 3650 3650 3650
+Connection ~ 3250 3650
+Wire Wire Line
+	5350 3700 3650 3700
+Wire Wire Line
+	3650 3700 3650 3650
+Connection ~ 3650 3650
+Wire Wire Line
+	5250 3350 5350 3350
+Wire Wire Line
+	5350 3250 5350 3350
+Wire Wire Line
+	5350 3250 5250 3250
+Connection ~ 5350 3350
+Wire Wire Line
+	4450 3350 4550 3350
+Wire Wire Line
+	4450 3200 4450 3250
+Wire Wire Line
+	4450 3250 4550 3250
+Connection ~ 4450 3250
+Wire Wire Line
+	4100 3150 4550 3150
+Wire Wire Line
+	4100 2750 4100 3150
+$Comp
+L placa-motor-pap-rescue:CONN_1 1b1
+U 1 1 5B0D5F2E
+P 4100 2600
+F 0 "1b1" H 4180 2600 40  0000 L CNN
+F 1 "CONN_1" H 4100 2655 30  0001 C CNN
+F 2 "~" H 4100 2600 60  0000 C CNN
+F 3 "~" H 4100 2600 60  0000 C CNN
+	1    4100 2600
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	4550 3450 4200 3450
+Wire Wire Line
+	4200 3450 4200 4100
+$Comp
+L placa-motor-pap-rescue:CONN_1 1a1
+U 1 1 5B0D5FCC
+P 4400 4100
+F 0 "1a1" H 4480 4100 40  0000 L CNN
+F 1 "CONN_1" H 4400 4155 30  0001 C CNN
+F 2 "~" H 4400 4100 60  0000 C CNN
+F 3 "~" H 4400 4100 60  0000 C CNN
+	1    4400 4100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4200 4100 4250 4100
+$Comp
+L placa-motor-pap-rescue:CONN_1 2b1
+U 1 1 5B0D6026
+P 5900 4100
+F 0 "2b1" H 5980 4100 40  0000 L CNN
+F 1 "CONN_1" H 5900 4155 30  0001 C CNN
+F 2 "~" H 5900 4100 60  0000 C CNN
+F 3 "~" H 5900 4100 60  0000 C CNN
+	1    5900 4100
+	1    0    0    -1  
+$EndComp
+$Comp
+L placa-motor-pap-rescue:CONN_1 2a1
+U 1 1 5B0D6035
+P 6050 2450
+F 0 "2a1" H 6130 2450 40  0000 L CNN
+F 1 "CONN_1" H 6050 2505 30  0001 C CNN
+F 2 "~" H 6050 2450 60  0000 C CNN
+F 3 "~" H 6050 2450 60  0000 C CNN
+	1    6050 2450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5250 3150 5650 3150
+Wire Wire Line
+	5650 3150 5650 2450
+Wire Wire Line
+	5650 2450 5900 2450
+Wire Wire Line
+	5250 3450 5450 3450
+Wire Wire Line
+	5450 3450 5450 4100
+Wire Wire Line
+	5450 4100 5750 4100
+$Comp
+L placa-motor-pap-rescue:CONN_3 K1
+U 1 1 5B0D60F0
+P 4000 1600
+F 0 "K1" V 3950 1600 50  0000 C CNN
+F 1 "CONN_3" V 4050 1600 40  0000 C CNN
+F 2 "~" H 4000 1600 60  0000 C CNN
+F 3 "~" H 4000 1600 60  0000 C CNN
+	1    4000 1600
+	0    -1   -1   0   
+$EndComp
+$Comp
+L placa-motor-pap-rescue:CONN_1 A0
+U 1 1 5B0D615C
+P 4400 2250
+F 0 "A0" H 4480 2250 40  0000 L CNN
+F 1 "CONN_1" H 4400 2305 30  0001 C CNN
+F 2 "~" H 4400 2250 60  0000 C CNN
+F 3 "~" H 4400 2250 60  0000 C CNN
+	1    4400 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4000 1950 4000 2250
+Wire Wire Line
+	4000 2250 4250 2250
+Wire Wire Line
+	4100 1950 5100 1950
+Wire Wire Line
+	5100 1950 5100 2150
+Wire Wire Line
+	5100 2150 5350 2150
+Connection ~ 5350 2150
+Wire Wire Line
+	3900 1950 3400 1950
+Wire Wire Line
+	3400 1950 3400 3650
+Connection ~ 3400 3650
+$Comp
+L placa-motor-pap-rescue:BC548 Q1
+U 1 1 5B0D62EC
+P 3150 2900
+F 0 "Q1" H 3150 2751 40  0000 R CNN
+F 1 "BC548" H 3150 3050 40  0000 R CNN
+F 2 "TO92" H 3050 3002 29  0000 C CNN
+F 3 "~" H 3150 2900 60  0000 C CNN
+	1    3150 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3250 3100 3250 3650
+$Comp
+L placa-motor-pap-rescue:BC548 Q2
+U 1 1 5B0D655E
+P 7450 2900
+F 0 "Q2" H 7450 2751 40  0000 R CNN
+F 1 "BC548" H 7450 3050 40  0000 R CNN
+F 2 "TO92" H 7350 3002 29  0000 C CNN
+F 3 "~" H 7450 2900 60  0000 C CNN
+	1    7450 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7250 2900 7100 2900
+Wire Wire Line
+	7550 3100 7550 3800
+Wire Wire Line
+	6150 2700 7550 2700
+Wire Wire Line
+	3950 3550 4550 3550
+Wire Wire Line
+	5500 3550 6150 3550
+Wire Wire Line
+	3250 3700 3250 3800
+Wire Wire Line
+	6600 2800 6600 2450
+Wire Wire Line
+	2150 2700 2150 2900
+Wire Wire Line
+	5500 2950 5800 2950
+Wire Wire Line
+	5400 2950 5500 2950
+Wire Wire Line
+	5350 2950 5400 2950
+Wire Wire Line
+	4500 2950 4550 2950
+Wire Wire Line
+	5350 2650 5350 2950
+Wire Wire Line
+	3250 3650 3250 3700
+Wire Wire Line
+	3650 3650 3400 3650
+Wire Wire Line
+	5350 3350 5350 3700
+Wire Wire Line
+	4450 3250 4450 3350
+Wire Wire Line
+	5350 2150 5350 2650
+Wire Wire Line
+	3400 3650 3250 3650
+$EndSCHEMATC
