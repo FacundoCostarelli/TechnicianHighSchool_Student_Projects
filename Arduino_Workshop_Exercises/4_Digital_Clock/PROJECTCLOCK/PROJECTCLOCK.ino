@@ -1,14 +1,19 @@
-// Reloj digital HH:MM con un display multiplexado de 4 digitos catodo comun.
-// Ejercicio del taller de 2018, terminado en 2026 para este repositorio.
-//
-// Segmentos a..g: pines 0 a 6, encienden con HIGH.
-// Digitos: pines 7 a 10, cada uno a la base de un 2N2222 a traves de 10k
-// (el digito se enciende con HIGH). El 7 es la decena de hora y el 10 la
-// unidad de minuto.
+// [ESP] Reloj digital HH:MM con un display multiplexado de 4 dígitos cátodo común.
+//       Ejercicio del taller de 2018, terminado en 2026 para este repositorio.
+//       Segmentos a..g: pines 0 a 6, encienden con HIGH.
+//       Dígitos: pines 7 a 10, cada uno a la base de un 2N2222 a través de 10k
+//       (el dígito se enciende con HIGH). El 7 es la decena de hora y el 10 la
+//       unidad de minuto.
+// [ENG] HH:MM digital clock with a multiplexed 4-digit common cathode display.
+//       2018 workshop exercise, finished in 2026 for this repository.
+//       Segments a..g: pins 0 to 6, they light with HIGH.
+//       Digits: pins 7 to 10, each one to the base of a 2N2222 through 10k
+//       (the digit lights with HIGH). Pin 7 is the tens of the hour and pin 10
+//       the units of the minute.
 int SEG[]={0,1,2,3,4,5,6};
 int DIG[]={7,8,9,10};
 
-// Hora a la que arranca el reloj
+// [ESP] Hora a la que arranca el reloj / [ENG] Time at which the clock starts
 int hora=12;
 int minuto=0;
 
@@ -28,7 +33,9 @@ void setup() {
 }
 void loop() {
   if(millis()-anterior>=MINUTO_MS){
-    anterior=anterior+MINUTO_MS; //se suma el periodo para no acumular error
+    // [ESP] Se suma el período para no acumular error
+    // [ENG] The period is added so the error does not build up
+    anterior=anterior+MINUTO_MS;
     AVANZAR();
   }
   MOSTRAR(0,hora/10);
@@ -46,7 +53,7 @@ void AVANZAR(){
     hora=0;
   }
 }
-//Enciende un solo digito durante 4 ms
+// [ESP] Enciende un solo dígito durante 4 ms / [ENG] Lights a single digit for 4 ms
 void MOSTRAR(int d,int n){
   NUMERO(n);
   digitalWrite(DIG[d],HIGH);

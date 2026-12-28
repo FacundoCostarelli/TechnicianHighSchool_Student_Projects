@@ -2,11 +2,15 @@ int A=0;
 int B=1;
 int C=2;
 int D=3;
-int T1=4; //los T son emisores comunes por lo que invierten y los display son catodo comun por lo que funcionan con 0 y se apagan con 1
+// [ESP] Los T son transistores en emisor común, por lo que invierten. Los displays son de cátodo
+//       común: funcionan con 0 y se apagan con 1
+// [ENG] The T transistors are in common emitter, so they invert. The displays are common
+//       cathode: they work with 0 and turn off with 1
+int T1=4;
 int T2=5;
 int CNT=0;
-int UND=0;//unidad que arranca en cero
-int DNA=0;//decena que arranca en 0
+int UND=0; // [ESP] Unidad, arranca en 0 / [ENG] Units digit, starts at 0
+int DNA=0; // [ESP] Decena, arranca en 0 / [ENG] Tens digit, starts at 0
 int BTN=6;
 int EST;
 
@@ -29,7 +33,9 @@ void loop() {
     digitalWrite(D, LOW);
     digitalWrite(T1,LOW);
     digitalWrite(T2,HIGH);
-    delay(5);              //ponemos 5ms de delay para prender cada display mientras el otro se apaga,asi sucesivamente
+    // [ESP] 5 ms para encender un display mientras el otro está apagado, y así sucesivamente
+    // [ENG] 5 ms with one display on while the other is off, and so on
+    delay(5);
     break;
     case 1:
     digitalWrite(A, HIGH);
@@ -209,15 +215,21 @@ void loop() {
  if(EST==LOW){
    CNT=CNT+1;
  }
-    if(CNT<10){ //como inicalmente cuenta en unidades entonces und adopta el valor de contador+1 asi pasa de 0 a 1 por ejemplo y decena por ahora queda en 0
+    // [ESP] Al principio cuenta solo unidades: UND toma el valor del contador y la decena queda en 0
+    // [ENG] At first it only counts units: UND takes the counter value and the tens digit stays at 0
+    if(CNT<10){
     UND=CNT;
     DNA=0;
   }
-  if((CNT<100)&&(CNT>9)){  //si el contador esta entre 100 y 10 pasa a BCD la unidad y decena
+  // [ESP] Si el contador está entre 10 y 99, separa la decena y la unidad
+  // [ENG] If the counter is between 10 and 99, it splits the tens and the units
+  if((CNT<100)&&(CNT>9)){
     DNA=CNT/10;
     UND=CNT-DNA*10;
   }
-  if(CNT==100){  //finalmente una vez que llega a 100 vuelve a empezar de 0 setando contador,unidad y decena todo en 0
+  // [ESP] Al llegar a 100 vuelve a empezar: contador, unidad y decena en 0
+  // [ENG] When it reaches 100 it starts again: counter, units and tens at 0
+  if(CNT==100){
     CNT=0;
     UND=0;
     DNA=0;

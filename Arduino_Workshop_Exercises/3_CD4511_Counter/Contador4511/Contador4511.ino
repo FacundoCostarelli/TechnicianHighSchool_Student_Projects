@@ -2,11 +2,15 @@ int A=0;
 int B=1;
 int C=2;
 int D=3;
-int T1=4; //los T son emisores comunes por lo que invierten y los display son catodo comun por lo que funcionan con 0 y se apagan con 1
+// [ESP] Los T son transistores en emisor común, por lo que invierten. Los displays son de cátodo
+//       común: funcionan con 0 y se apagan con 1
+// [ENG] The T transistors are in common emitter, so they invert. The displays are common
+//       cathode: they work with 0 and turn off with 1
+int T1=4;
 int T2=5;
 int CNT=0;
-int UND=0;//unidad que arranca en cero
-int DNA=0;//decena que arranca en 0
+int UND=0; // [ESP] Unidad, arranca en 0 / [ENG] Units digit, starts at 0
+int DNA=0; // [ESP] Decena, arranca en 0 / [ENG] Tens digit, starts at 0
 
 
 void setup() {
@@ -20,11 +24,14 @@ void setup() {
 
 void loop() {
   int x;
-  for(x=0;x<50;x++){  //es un vector que va de 0 a 50 de forma ascendiente 
-                      //esos 50 representa la cant de veces que parpadean ambos display
-                      //es decir la cant de veces que hacen el multiplexado
-                      // para que cuente de a 1 segundo
-  switch(UND){        //con switch pregunta si es la variable tal ej"und" y entonces realiza lo de abajo.
+  // [ESP] Repite el multiplexado de los dos displays 50 veces, unos 11 ms cada vez, antes de
+  //       avanzar la cuenta
+  // [ENG] Repeats the multiplexing of both displays 50 times, about 11 ms each, before the count
+  //       moves on
+  for(x=0;x<50;x++){
+  // [ESP] Según el valor de la variable (por ejemplo UND) ejecuta el caso que corresponde
+  // [ENG] Runs the case that matches the value of the variable (for example UND)
+  switch(UND){
     case 0:
     digitalWrite(A, LOW);
     digitalWrite(B, LOW);
@@ -32,7 +39,9 @@ void loop() {
     digitalWrite(D, LOW);
     digitalWrite(T1,LOW);
     digitalWrite(T2,HIGH);
-    delay(5);              //ponemos 5ms de delay para prender cada display mientras el otro se apaga,asi sucesivamente
+    // [ESP] 5 ms para encender un display mientras el otro está apagado, y así sucesivamente
+    // [ENG] 5 ms with one display on while the other is off, and so on
+    delay(5);
     break;
     case 1:
     digitalWrite(A, HIGH);
@@ -208,21 +217,32 @@ void loop() {
     delay(5);
     break;
   }
-  digitalWrite(T1,LOW);//al final de aparecer cada numero limpia la pantalla 1ms
+  // [ESP] Después de mostrar cada número limpia la pantalla durante 1 ms
+  // [ENG] After showing each number it clears the display for 1 ms
+  digitalWrite(T1,LOW);
   digitalWrite(T2,LOW);
   delay(1);
   }
-  CNT=CNT+1;//es para que cuente de forma ascendente porque sino siempre aparece el mismo numero sucesivamente ej 0
-            //aplica para unidades y decenas  
-  if(CNT<10){ //como inicalmente cuenta en unidades entonces und adopta el valor de contador+1 asi pasa de 0 a 1 por ejemplo y decena por ahora queda en 0
+  // [ESP] Avanza la cuenta; si no, aparecería siempre el mismo número. Vale para unidades y
+  //       decenas
+  // [ENG] Moves the count up; otherwise the same number would always appear. Applies to units and
+  //       tens
+  CNT=CNT+1;
+  // [ESP] Al principio cuenta solo unidades: UND toma el valor del contador y la decena queda en 0
+  // [ENG] At first it only counts units: UND takes the counter value and the tens digit stays at 0
+  if(CNT<10){
     UND=CNT;
     DNA=0;
   }
-  if((CNT<100)&&(CNT>9)){  //si el contador esta entre 100 y 10 pasa a BCD la unidad y decena
+  // [ESP] Si el contador está entre 10 y 99, separa la decena y la unidad
+  // [ENG] If the counter is between 10 and 99, it splits the tens and the units
+  if((CNT<100)&&(CNT>9)){
     DNA=CNT/10;
     UND=CNT-DNA*10;
   }
-  if(CNT==100){  //finalmente una vez que llega a 100 vuelve a empezar de 0 setando contador,unidad y decena todo en 0
+  // [ESP] Al llegar a 100 vuelve a empezar: contador, unidad y decena en 0
+  // [ENG] When it reaches 100 it starts again: counter, units and tens at 0
+  if(CNT==100){
     CNT=0;
     UND=0;
     DNA=0;

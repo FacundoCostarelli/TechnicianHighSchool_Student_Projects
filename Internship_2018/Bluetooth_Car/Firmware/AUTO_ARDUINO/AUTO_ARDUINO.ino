@@ -1,13 +1,15 @@
-int izqA = 5; // Pins de entradas
+int izqA = 5; // [ESP] Pines que manejan los motores / [ENG] Pins that drive the motors
 int izqB = 6; 
 int derA = 9; 
 int derB = 10;
 int servo = 3;                  
-int estado = 'c';               // inicia detenido
+int estado = 'c';               // [ESP] Inicia detenido / [ENG] Starts stopped
 
 void setup()  { 
-  Serial.begin(9600);           // inicia el puerto serial para comunicarse
-  pinMode(derA, OUTPUT);        // con el Bluetooth
+  // [ESP] Inicia el puerto serie para comunicarse con el Bluetooth
+  // [ENG] Starts the serial port to talk to the Bluetooth module
+  Serial.begin(9600);
+  pinMode(derA, OUTPUT);
   pinMode(derB, OUTPUT);
   pinMode(izqA, OUTPUT);
   pinMode(izqB, OUTPUT);
@@ -15,35 +17,37 @@ void setup()  {
 } 
 
 void loop()  {   
-  if(Serial.available()>0){    // Lee el caracter enviado por bluetooth 
-    estado = Serial.read();    // y lo almacena en estado 
+  // [ESP] Lee el carácter enviado por Bluetooth y lo guarda en estado
+  // [ENG] Reads the character sent over Bluetooth and stores it in estado
+  if(Serial.available()>0){
+    estado = Serial.read();
   }
   SERVO();
-  if(estado == 'a'){           // Boton "FWD" para acelerar 
+  if(estado == 'a'){           // [ESP] Botón "FWD": acelerar / [ENG] "FWD" button: accelerate
     digitalWrite(derB, LOW);     
     digitalWrite(izqB, LOW); 
     digitalWrite(derA, HIGH);  
     digitalWrite(izqA, HIGH);       
   }
-  if(estado == 'b'){           // Boton "LEFT" girar a la izquierda 
+  if(estado == 'b'){           // [ESP] Botón "LEFT": girar a la izquierda / [ENG] "LEFT" button: turn left
     digitalWrite(derB, LOW);     
     digitalWrite(izqB, LOW); 
     digitalWrite(derA, LOW);  
     digitalWrite(izqA, HIGH);      
   }
-  if(estado == 'c'){           // Boton "STOP" detener el auto
+  if(estado == 'c'){           // [ESP] Botón "STOP": detener el auto / [ENG] "STOP" button: stop the car
     digitalWrite(derB, LOW);     
     digitalWrite(izqB, LOW); 
     digitalWrite(derA, LOW);    
     digitalWrite(izqA, LOW); 
   }
-  if(estado == 'd'){           // Boton "RIGHT" girar a la derecha
+  if(estado == 'd'){           // [ESP] Botón "RIGHT": girar a la derecha / [ENG] "RIGHT" button: turn right
     digitalWrite(derB, LOW);     
     digitalWrite(izqB, LOW);
     digitalWrite(izqA, LOW);
     digitalWrite(derA, HIGH);  
   } 
-  if(estado == 'e'){           // Boton "BWD" ir marcha atrás
+  if(estado == 'e'){           // [ESP] Botón "BWD": ir marcha atrás / [ENG] "BWD" button: go backwards
     digitalWrite(derA, LOW);    
     digitalWrite(izqA, LOW);
     digitalWrite(derB, HIGH);  
