@@ -28,6 +28,9 @@
 | [6_Thermometer_Board](6_Thermometer_Board) | KiCad board: LM35 sensor, LM324, ADC0808 converter and eight LEDs | Design |
 | [7_Analog_And_Power](7_Analog_And_Power) | TRIAC control, motor speed control with NE555 (with report) and transceiver | Simulations and report |
 
+![Thermometer board, both sides](Images/Thermometer_Board_Render.png)
+*Exercise 6: thermometer board rendered from the KiCad file. Component side on the left, copper side on the right.*
+
 The sketches were compiled for this repository with the Arduino AVR compiler. They were not tested again on real hardware. Exercises 4 and 5 were left unfinished in 2018 and were completed for this repository; the Arduino pins of both are listed at the top of each sketch.
 
 ---

@@ -28,6 +28,9 @@
 | [6_Thermometer_Board](6_Thermometer_Board) | Placa en KiCad: sensor LM35, LM324, conversor ADC0808 y ocho LED | Diseño |
 | [7_Analog_And_Power](7_Analog_And_Power) | Control con TRIAC, control de velocidad de un motor con NE555 (con informe) y transceptor | Simulaciones e informe |
 
+![Placa del termómetro, vista de las dos caras](Images/Thermometer_Board_Render.png)
+*Ejercicio 6: placa del termómetro generada desde el archivo de KiCad. A la izquierda, la cara de los componentes; a la derecha, la de las pistas.*
+
 Los programas se compilaron para este repositorio con el compilador AVR de Arduino. No se volvieron a probar en hardware real. Los ejercicios 4 y 5 habían quedado sin terminar en 2018 y se completaron para este repositorio; los pines de Arduino de ambos están al comienzo de cada programa.
 
 ---
